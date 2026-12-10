@@ -1,0 +1,4841 @@
+{
+  "iptvOrgSports": [],
+  "epgShareSports": [
+    {
+      "id": "Sony.Ten.5.HD.in",
+      "name": "Sony Ten 5 HD",
+      "feed": "IN1"
+    },
+    {
+      "id": "Sony.Ten.1.HD.in",
+      "name": "Sony Ten 1 HD",
+      "feed": "IN1"
+    },
+    {
+      "id": "Sony.Max.SD.in",
+      "name": "Sony Max SD",
+      "feed": "IN1"
+    },
+    {
+      "id": "Sony.Ten.1.in",
+      "name": "Sony Ten 1",
+      "feed": "IN1"
+    },
+    {
+      "id": "Sony.Ten.3.Hindi.in",
+      "name": "Sony Ten 3 Hindi",
+      "feed": "IN1"
+    },
+    {
+      "id": "Sony.Ten.5.in",
+      "name": "Sony Ten 5",
+      "feed": "IN1"
+    },
+    {
+      "id": "Jio.Sports.HD.in",
+      "name": "Jio Sports HD",
+      "feed": "IN1"
+    },
+    {
+      "id": "Sony.Ten.2.HD.in",
+      "name": "Sony Ten 2 HD",
+      "feed": "IN1"
+    },
+    {
+      "id": "Sony.Ten.3.HD.Hindi.in",
+      "name": "Sony Ten 3 HD Hindi",
+      "feed": "IN1"
+    },
+    {
+      "id": "Eurosport.in",
+      "name": "Eurosport",
+      "feed": "IN1"
+    },
+    {
+      "id": "Sony.Ten.4.HD.Tamil.in",
+      "name": "Sony Ten 4 HD Tamil",
+      "feed": "IN1"
+    },
+    {
+      "id": "Sony.Ten.4.HD.Telugu.in",
+      "name": "Sony Ten 4 HD Telugu",
+      "feed": "IN1"
+    },
+    {
+      "id": "Sony.Ten.4.Tamil.in",
+      "name": "Sony Ten 4 Tamil",
+      "feed": "IN1"
+    },
+    {
+      "id": "Sony.Ten.4.Telugu.in",
+      "name": "Sony Ten 4 Telugu",
+      "feed": "IN1"
+    },
+    {
+      "id": "Star.Sports.2.Hindi.HD.in",
+      "name": "Star Sports 2 Hindi HD",
+      "feed": "IN1"
+    },
+    {
+      "id": "Star.Sports.2.Hindi.in",
+      "name": "Star Sports 2 Hindi",
+      "feed": "IN1"
+    },
+    {
+      "id": "Star.Sports.Khel.in",
+      "name": "Star Sports Khel",
+      "feed": "IN1"
+    },
+    {
+      "id": "Star.Sports.2.Telugu.in",
+      "name": "Star Sports 2 Telugu",
+      "feed": "IN1"
+    },
+    {
+      "id": "Star.Sports.2.Tamil.in",
+      "name": "Star Sports 2 Tamil",
+      "feed": "IN1"
+    },
+    {
+      "id": "All.Women's.Sports.Network.in",
+      "name": "All Women's Sports Network",
+      "feed": "IN1"
+    },
+    {
+      "id": "Football.Blockbusters.24x7.in",
+      "name": "Football Blockbusters 24x7",
+      "feed": "IN1"
+    },
+    {
+      "id": "SkySp.PL.HD.uk",
+      "name": "SkySp PL HD",
+      "feed": "UK1"
+    },
+    {
+      "id": "BBC.One.N.West.HD.uk",
+      "name": "BBC One N West HD",
+      "feed": "UK1"
+    },
+    {
+      "id": "BBC.One.CI.HD.uk",
+      "name": "BBC One CI HD",
+      "feed": "UK1"
+    },
+    {
+      "id": "Sky.Sports.NFL.uk",
+      "name": "Sky Sports NFL",
+      "feed": "UK1"
+    },
+    {
+      "id": "SkySp.Tennis.HD.uk",
+      "name": "SkySp Tennis HD",
+      "feed": "UK1"
+    },
+    {
+      "id": "SkySp+.uk",
+      "name": "SkySp+",
+      "feed": "UK1"
+    },
+    {
+      "id": "Premier.Sports.2.HD.uk",
+      "name": "Premier Sports 2 HD",
+      "feed": "UK1"
+    },
+    {
+      "id": "SONY.MAX.HD.uk",
+      "name": "SONY MAX HD",
+      "feed": "UK1"
+    },
+    {
+      "id": "Premier.Sports.1.HD.uk",
+      "name": "Premier Sports 1 HD",
+      "feed": "UK1"
+    },
+    {
+      "id": "TNT.Sports.Box.Office.uk",
+      "name": "TNT Sports Box Office",
+      "feed": "UK1"
+    },
+    {
+      "id": "TNT.Sports.1.HD.uk",
+      "name": "TNT Sports 1 HD",
+      "feed": "UK1"
+    },
+    {
+      "id": "BBC.One.S.East.HD.uk",
+      "name": "BBC One S East HD",
+      "feed": "UK1"
+    },
+    {
+      "id": "BBC.One.Yorks.HD.uk",
+      "name": "BBC One Yorks HD",
+      "feed": "UK1"
+    },
+    {
+      "id": "SkySp.ActionHD.uk",
+      "name": "SkySp ActionHD",
+      "feed": "UK1"
+    },
+    {
+      "id": "TNT.Sports.5.HD.uk",
+      "name": "TNT Sports 5 HD",
+      "feed": "UK1"
+    },
+    {
+      "id": "BBC.One.EastHD.uk",
+      "name": "BBC One EastHD",
+      "feed": "UK1"
+    },
+    {
+      "id": "BBC.One.S.West.HD.uk",
+      "name": "BBC One S West HD",
+      "feed": "UK1"
+    },
+    {
+      "id": "SkySp.News.HD.uk",
+      "name": "SkySp News HD",
+      "feed": "UK1"
+    },
+    {
+      "id": "TNT.Sports.10.HD.uk",
+      "name": "TNT Sports 10 HD",
+      "feed": "UK1"
+    },
+    {
+      "id": "TNT.Sports.2.HD.uk",
+      "name": "TNT Sports 2 HD",
+      "feed": "UK1"
+    },
+    {
+      "id": "SkySp.Mix.HD.uk",
+      "name": "SkySp Mix HD",
+      "feed": "UK1"
+    },
+    {
+      "id": "Sky.Sports.Ultra.HD.2.uk",
+      "name": "Sky Sports Ultra HD 2",
+      "feed": "UK1"
+    },
+    {
+      "id": "TNT.Sports.3.HD.uk",
+      "name": "TNT Sports 3 HD",
+      "feed": "UK1"
+    },
+    {
+      "id": "BBC.One.Y.and.L.HD.uk",
+      "name": "BBC One Y and L HD",
+      "feed": "UK1"
+    },
+    {
+      "id": "ITV4.HD.uk",
+      "name": "ITV4 HD",
+      "feed": "UK1"
+    },
+    {
+      "id": "BBC.One.WM.HD.uk",
+      "name": "BBC One WM HD",
+      "feed": "UK1"
+    },
+    {
+      "id": "SkySp.Action.uk",
+      "name": "SkySp Action",
+      "feed": "UK1"
+    },
+    {
+      "id": "SkySp.Fball.uk",
+      "name": "SkySp Fball",
+      "feed": "UK1"
+    },
+    {
+      "id": "BBC.One.E.Mid.HD.uk",
+      "name": "BBC One E Mid HD",
+      "feed": "UK1"
+    },
+    {
+      "id": "ITV4+1.uk",
+      "name": "ITV4+1",
+      "feed": "UK1"
+    },
+    {
+      "id": "TNT.Sports.8.HD.uk",
+      "name": "TNT Sports 8 HD",
+      "feed": "UK1"
+    },
+    {
+      "id": "TNT.Sports.7.HD.uk",
+      "name": "TNT Sports 7 HD",
+      "feed": "UK1"
+    },
+    {
+      "id": "TNT.Sport.BoxOffice.HD.uk",
+      "name": "TNT Sport BoxOffice HD",
+      "feed": "UK1"
+    },
+    {
+      "id": "BBC.One.ScotHD.uk",
+      "name": "BBC One ScotHD",
+      "feed": "UK1"
+    },
+    {
+      "id": "SkySp.Cricket.uk",
+      "name": "SkySp Cricket",
+      "feed": "UK1"
+    },
+    {
+      "id": "SkySp.F1.uk",
+      "name": "SkySp F1",
+      "feed": "UK1"
+    },
+    {
+      "id": "BBC.One.Lon.HD.uk",
+      "name": "BBC One Lon HD",
+      "feed": "UK1"
+    },
+    {
+      "id": "SONY.MAX.2.uk",
+      "name": "SONY MAX 2",
+      "feed": "UK1"
+    },
+    {
+      "id": "Racing.TV.HD.uk",
+      "name": "Racing TV HD",
+      "feed": "UK1"
+    },
+    {
+      "id": "TNT.Sports.Ultimate.HD.uk",
+      "name": "TNT Sports Ultimate HD",
+      "feed": "UK1"
+    },
+    {
+      "id": "BBC.One.Sth.HD.uk",
+      "name": "BBC One Sth HD",
+      "feed": "UK1"
+    },
+    {
+      "id": "TNT.Sports.6.HD.uk",
+      "name": "TNT Sports 6 HD",
+      "feed": "UK1"
+    },
+    {
+      "id": "SkySp+HD.uk",
+      "name": "SkySp+HD",
+      "feed": "UK1"
+    },
+    {
+      "id": "BBC.One.West.HD.uk",
+      "name": "BBC One West HD",
+      "feed": "UK1"
+    },
+    {
+      "id": "BBC.One.NE.and.C.HD.uk",
+      "name": "BBC One NE and C HD",
+      "feed": "UK1"
+    },
+    {
+      "id": "BBC.One.Wal.HD.uk",
+      "name": "BBC One Wal HD",
+      "feed": "UK1"
+    },
+    {
+      "id": "SkySp.Fball.HD.uk",
+      "name": "SkySp Fball HD",
+      "feed": "UK1"
+    },
+    {
+      "id": "BBC.One.NI.HD.uk",
+      "name": "BBC One NI HD",
+      "feed": "UK1"
+    },
+    {
+      "id": "SkySp.Racing.uk",
+      "name": "SkySp Racing",
+      "feed": "UK1"
+    },
+    {
+      "id": "SkySp.Golf.HD.uk",
+      "name": "SkySp Golf HD",
+      "feed": "UK1"
+    },
+    {
+      "id": "TNT.Sports.4.HD.uk",
+      "name": "TNT Sports 4 HD",
+      "feed": "UK1"
+    },
+    {
+      "id": "SkySp.Golf.uk",
+      "name": "SkySp Golf",
+      "feed": "UK1"
+    },
+    {
+      "id": "Racing.TV.uk",
+      "name": "Racing TV",
+      "feed": "UK1"
+    },
+    {
+      "id": "TNT.Sports.9.HD.uk",
+      "name": "TNT Sports 9 HD",
+      "feed": "UK1"
+    },
+    {
+      "id": "SkySp.F1.HD.uk",
+      "name": "SkySp F1 HD",
+      "feed": "UK1"
+    },
+    {
+      "id": "SkySp.Racing.HD.uk",
+      "name": "SkySp Racing HD",
+      "feed": "UK1"
+    },
+    {
+      "id": "Sky.Sports.Ultra.HD.1.uk",
+      "name": "Sky Sports Ultra HD 1",
+      "feed": "UK1"
+    },
+    {
+      "id": "TNT.Sports.Box.Office.2.uk",
+      "name": "TNT Sports Box Office 2",
+      "feed": "UK1"
+    },
+    {
+      "id": "Sky.Sports.Football.HD.uk",
+      "name": "Sky Sports Football HD",
+      "feed": "UK1"
+    },
+    {
+      "id": "MILB-InlandEmpire66ers.us",
+      "name": "MILB - Inland Empire 66ers",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-RenoAces.us",
+      "name": "MILB - Reno Aces",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-EverettAquaSox.us",
+      "name": "MILB - Everett AquaSox",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-LasVegasAviators.us",
+      "name": "MILB - Las Vegas Aviators",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-BirminghamBarons.us",
+      "name": "MILB - Birmingham Barons",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-LouisvilleBats.us",
+      "name": "MILB - Louisville Bats",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-ChesapeakeBaysox.us",
+      "name": "MILB - Chesapeake Baysox",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-SaltLakeBees.us",
+      "name": "MILB - Salt Lake Bees",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-MontgomeryBiscuits.us",
+      "name": "MILB - Montgomery Biscuits",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-BuffaloBisons.us",
+      "name": "MILB - Buffalo Bisons",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-DunedinBlueJays.us",
+      "name": "MILB - Dunedin Blue Jays",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-WilmingtonBlueRocks.us",
+      "name": "MILB - Wilmington Blue Rocks",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-PensacolaBlueWahoos.us",
+      "name": "MILB - Pensacola Blue Wahoos",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-JerseyShoreBlueClaws.us",
+      "name": "MILB - Jersey Shore BlueClaws",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-DurhamBulls.us",
+      "name": "MILB - Durham Bulls",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-VancouverCanadians.us",
+      "name": "MILB - Vancouver Canadians",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-KannapolisCannonBallers.us",
+      "name": "MILB - Kannapolis Cannon Ballers",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-LakeCountyCaptains.us",
+      "name": "MILB - Lake County Captains",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-PalmBeachCardinals.us",
+      "name": "MILB - Palm Beach Cardinals",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-PeoriaChiefs.us",
+      "name": "MILB - Peoria Chiefs",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-ElPasoChihuahuas.us",
+      "name": "MILB - El Paso Chihuahuas",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-ColumbusClingstones.us",
+      "name": "MILB - Columbus Clingstones",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-ColumbusClippers.us",
+      "name": "MILB - Columbus Clippers",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-OklahomaCityComets.us",
+      "name": "MILB - Oklahoma City Comets",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-HickoryCrawdads.us",
+      "name": "MILB - Hickory Crawdads",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-IowaCubs.us",
+      "name": "MILB - Iowa Cubs",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-SouthBendCubs.us",
+      "name": "MILB - South Bend Cubs",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-AltoonaCurve.us",
+      "name": "MILB - Altoona Curve",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-BrooklynCyclones.us",
+      "name": "MILB - Brooklyn Cyclones",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-Winston-SalemDash.us",
+      "name": "MILB - Winston-Salem Dash",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-DaytonDragons.us",
+      "name": "MILB - Dayton Dragons",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-TulsaDrillers.us",
+      "name": "MILB - Tulsa Drillers",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-GreenvilleDrive.us",
+      "name": "MILB - Greenville Drive",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-Tri-CityDustDevils.us",
+      "name": "MILB - Tri-City Dust Devils",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-EugeneEmeralds.us",
+      "name": "MILB - Eugene Emeralds",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-RomeEmperors.us",
+      "name": "MILB - Rome Emperors",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-RoundRockExpress.us",
+      "name": "MILB - Round Rock Express",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-ReadingFightinPhils.us",
+      "name": "MILB - Reading Fightin Phils",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-ColumbiaFireflies.us",
+      "name": "MILB - Columbia Fireflies",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-NewHampshireFisherCats.us",
+      "name": "MILB - New Hampshire Fisher Cats",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-RichmondFlyingSquirrels.us",
+      "name": "MILB - Richmond Flying Squirrels",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-LakelandFlyingTigers.us",
+      "name": "MILB - Lakeland Flying Tigers",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-SanJoseGiants.us",
+      "name": "MILB - San Jose Giants",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-GreensboroGrasshoppers.us",
+      "name": "MILB - Greensboro Grasshoppers",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-AugustaGreenJackets.us",
+      "name": "MILB - Augusta GreenJackets",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-FresnoGrizzlies.us",
+      "name": "MILB - Fresno Grizzlies",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-JupiterHammerheads.us",
+      "name": "MILB - Jupiter Hammerheads",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-Scranton/Wilkes-BarreHighlanders.us",
+      "name": "MILB - Scranton/Wilkes-Barre Highlanders",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-CorpusChristiHooks.us",
+      "name": "MILB - Corpus Christi Hooks",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-HillsboroHops.us",
+      "name": "MILB - Hillsboro Hops",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-BowlingGreenHotRods.us",
+      "name": "MILB - Bowling Green Hot Rods",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-HillCityHowlers.us",
+      "name": "MILB - Hill City Howlers",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-IndianapolisIndians.us",
+      "name": "MILB - Indianapolis Indians",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-SpokaneIndians.us",
+      "name": "MILB - Spokane Indians",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-LehighValleyIronPigs.us",
+      "name": "MILB - Lehigh Valley IronPigs",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-AlbuquerqueIsotopes.us",
+      "name": "MILB - Albuquerque Isotopes",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-JacksonvilleJumboShrimp.us",
+      "name": "MILB - Jacksonville Jumbo Shrimp",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-CedarRapidsKernels.us",
+      "name": "MILB - Cedar Rapids Kernels",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-FrederickKeys.us",
+      "name": "MILB - Frederick Keys",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-CharlotteKnights.us",
+      "name": "MILB - Charlotte Knights",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-ChattanoogaLookouts.us",
+      "name": "MILB - Chattanooga Lookouts",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-GreatLakesLoons.us",
+      "name": "MILB - Great Lakes Loons",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-LansingLugnuts.us",
+      "name": "MILB - Lansing Lugnuts",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-BradentonMarauders.us",
+      "name": "MILB - Bradenton Marauders",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-SyracuseMets.us",
+      "name": "MILB - Syracuse Mets",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-St.LucieMets.us",
+      "name": "MILB - St. Lucie Mets",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-FortMyersMightyMussels.us",
+      "name": "MILB - Fort Myers Mighty Mussels",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-SanAntonioMissions.us",
+      "name": "MILB - San Antonio Missions",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-ToledoMudHens.us",
+      "name": "MILB - Toledo Mud Hens",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-FredericksburgNationals.us",
+      "name": "MILB - Fredericksburg Nationals",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-NorthwestArkansasNaturals.us",
+      "name": "MILB - Northwest Arkansas Naturals",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-SomersetPatriots.us",
+      "name": "MILB - Somerset Patriots",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-MyrtleBeachPelicans.us",
+      "name": "MILB - Myrtle Beach Pelicans",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-StocktonPorts.us",
+      "name": "MILB - Stockton Ports",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-RanchoCucamongaQuakes.us",
+      "name": "MILB - Rancho Cucamonga Quakes",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-TacomaRainiers.us",
+      "name": "MILB - Tacoma Rainiers",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-VisaliaRawhide.us",
+      "name": "MILB - Visalia Rawhide",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-WorcesterRedSox.us",
+      "name": "MILB - Worcester Red Sox",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-RochesterRedWings.us",
+      "name": "MILB - Rochester Red Wings",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-MemphisRedbirds.us",
+      "name": "MILB - Memphis Redbirds",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-HudsonValleyRenegades.us",
+      "name": "MILB - Hudson Valley Renegades",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-SalemRidgeYaks.us",
+      "name": "MILB - Salem RidgeYaks",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-QuadCitiesRiverBandits.us",
+      "name": "MILB - Quad Cities River Bandits",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-SacramentoRiverCats.us",
+      "name": "MILB - Sacramento River Cats",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-CharlestonRiverDogs.us",
+      "name": "MILB - Charleston RiverDogs",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-MidlandRockHounds.us",
+      "name": "MILB - Midland RockHounds",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-FriscoRoughRiders.us",
+      "name": "MILB - Frisco RoughRiders",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-AkronRubberDucks.us",
+      "name": "MILB - Akron RubberDucks",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-BinghamtonRumblePonies.us",
+      "name": "MILB - Binghamton Rumble Ponies",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-St.PaulSaints.us",
+      "name": "MILB - St. Paul Saints",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-PortlandSeaDogs.us",
+      "name": "MILB - Portland Sea Dogs",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-ErieSeaWolves.us",
+      "name": "MILB - Erie SeaWolves",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-HarrisburgSenators.us",
+      "name": "MILB - Harrisburg Senators",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-DelmarvaShorebirds.us",
+      "name": "MILB - Delmarva Shorebirds",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-BiloxiShuckers.us",
+      "name": "MILB - Biloxi Shuckers",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-BeloitSkyCarp.us",
+      "name": "MILB - Beloit Sky Carp",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-KnoxvilleSmokies.us",
+      "name": "MILB - Knoxville Smokies",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-AmarilloSodPoodles.us",
+      "name": "MILB - Amarillo Sod Poodles",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-NashvilleSounds.us",
+      "name": "MILB - Nashville Sounds",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-SugarLandSpaceCowboys.us",
+      "name": "MILB - Sugar Land Space Cowboys",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-HubCitySpartanburgers.us",
+      "name": "MILB - Hub City Spartanburgers",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-OzarksSpringbirds.us",
+      "name": "MILB - Ozarks Springbirds",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-LakeElsinoreStorm.us",
+      "name": "MILB - Lake Elsinore Storm",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-OmahaStormChasers.us",
+      "name": "MILB - Omaha Storm Chasers",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-GwinnettStripers.us",
+      "name": "MILB - Gwinnett Stripers",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-TampaTarpons.us",
+      "name": "MILB - Tampa Tarpons",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-ClearwaterThreshers.us",
+      "name": "MILB - Clearwater Threshers",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-NorfolkTides.us",
+      "name": "MILB - Norfolk Tides",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-WisconsinTimberRattlers.us",
+      "name": "MILB - Wisconsin Timber Rattlers",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-FortWayneTinCaps.us",
+      "name": "MILB - Fort Wayne TinCaps",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-DaytonaTortugas.us",
+      "name": "MILB - Daytona Tortugas",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-AshevilleTourists.us",
+      "name": "MILB - Asheville Tourists",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-OntarioTowerBuzzers.us",
+      "name": "MILB - Ontario Tower Buzzers",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-RocketCityTrashPandas.us",
+      "name": "MILB - Rocket City Trash Pandas",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-ArkansasTravelers.us",
+      "name": "MILB - Arkansas Travelers",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-WilsonWarbirds.us",
+      "name": "MILB - Wilson Warbirds",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-WestMichiganWhitecaps.us",
+      "name": "MILB - West Michigan Whitecaps",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-WichitaWindSurge.us",
+      "name": "MILB - Wichita Wind Surge",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-FayettevilleWoodpeckers.us",
+      "name": "MILB - Fayetteville Woodpeckers",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MILB-HartfordYardGoats.us",
+      "name": "MILB - Hartford Yard Goats",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLB-LosAngelesAngels.us",
+      "name": "MLB - Los Angeles Angels",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLB-HoustonAstros.us",
+      "name": "MLB - Houston Astros",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLB-Athletics.us",
+      "name": "MLB - Athletics",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLB-TorontoBlueJays.us",
+      "name": "MLB - Toronto Blue Jays",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLB-AtlantaBraves.us",
+      "name": "MLB - Atlanta Braves",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLB-MilwaukeeBrewers.us",
+      "name": "MLB - Milwaukee Brewers",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLB-St.LouisCardinals.us",
+      "name": "MLB - St. Louis Cardinals",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLB-ChicagoCubs.us",
+      "name": "MLB - Chicago Cubs",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLB-ArizonaDiamondbacks.us",
+      "name": "MLB - Arizona Diamondbacks",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLB-LosAngelesDodgers.us",
+      "name": "MLB - Los Angeles Dodgers",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLB-SanFranciscoGiants.us",
+      "name": "MLB - San Francisco Giants",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLB-ClevelandGuardians.us",
+      "name": "MLB - Cleveland Guardians",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLB-SeattleMariners.us",
+      "name": "MLB - Seattle Mariners",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLB-MiamiMarlins.us",
+      "name": "MLB - Miami Marlins",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLB-NewYorkMets.us",
+      "name": "MLB - New York Mets",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLB-WashingtonNationals.us",
+      "name": "MLB - Washington Nationals",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLB-BaltimoreOrioles.us",
+      "name": "MLB - Baltimore Orioles",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLB-SanDiegoPadres.us",
+      "name": "MLB - San Diego Padres",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLB-PhiladelphiaPhillies.us",
+      "name": "MLB - Philadelphia Phillies",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLB-PittsburghPirates.us",
+      "name": "MLB - Pittsburgh Pirates",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLB-TexasRangers.us",
+      "name": "MLB - Texas Rangers",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLB-TampaBayRays.us",
+      "name": "MLB - Tampa Bay Rays",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLB-BostonRedSox.us",
+      "name": "MLB - Boston Red Sox",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLB-CincinnatiReds.us",
+      "name": "MLB - Cincinnati Reds",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLB-ColoradoRockies.us",
+      "name": "MLB - Colorado Rockies",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLB-KansasCityRoyals.us",
+      "name": "MLB - Kansas City Royals",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLB-DetroitTigers.us",
+      "name": "MLB - Detroit Tigers",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLB-MinnesotaTwins.us",
+      "name": "MLB - Minnesota Twins",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLB-ChicagoWhiteSox.us",
+      "name": "MLB - Chicago White Sox",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLB-NewYorkYankees.us",
+      "name": "MLB - New York Yankees",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLS-AtlantaUnitedFC.us",
+      "name": "MLS - Atlanta United FC",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLS-AustinFC.us",
+      "name": "MLS - Austin FC",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLS-CFMontréal.us",
+      "name": "MLS - CF Montréal",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLS-CharlotteFC.us",
+      "name": "MLS - Charlotte FC",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLS-ChicagoFireFC.us",
+      "name": "MLS - Chicago Fire FC",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLS-ColoradoRapids.us",
+      "name": "MLS - Colorado Rapids",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLS-ColumbusCrew.us",
+      "name": "MLS - Columbus Crew",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLS-D.C.United.us",
+      "name": "MLS - D.C. United",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLS-FCCincinnati.us",
+      "name": "MLS - FC Cincinnati",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLS-FCDallas.us",
+      "name": "MLS - FC Dallas",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLS-HoustonDynamoFC.us",
+      "name": "MLS - Houston Dynamo FC",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLS-InterMiamiCF.us",
+      "name": "MLS - Inter Miami CF",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLS-LAGalaxy.us",
+      "name": "MLS - LA Galaxy",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLS-LAFC.us",
+      "name": "MLS - LAFC",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLS-MinnesotaUnitedFC.us",
+      "name": "MLS - Minnesota United FC",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLS-NashvilleSC.us",
+      "name": "MLS - Nashville SC",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLS-NewEnglandRevolution.us",
+      "name": "MLS - New England Revolution",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLS-NewYorkCityFC.us",
+      "name": "MLS - New York City FC",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLS-OrlandoCitySC.us",
+      "name": "MLS - Orlando City SC",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLS-PhiladelphiaUnion.us",
+      "name": "MLS - Philadelphia Union",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLS-PortlandTimbers.us",
+      "name": "MLS - Portland Timbers",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLS-RealSaltLake.us",
+      "name": "MLS - Real Salt Lake",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLS-RedBullNewYork.us",
+      "name": "MLS - Red Bull New York",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLS-SanDiegoFC.us",
+      "name": "MLS - San Diego FC",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLS-SanJoseEarthquakes.us",
+      "name": "MLS - San Jose Earthquakes",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLS-SeattleSoundersFC.us",
+      "name": "MLS - Seattle Sounders FC",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLS-SportingKansasCity.us",
+      "name": "MLS - Sporting Kansas City",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLS-St.LouisCITYSC.us",
+      "name": "MLS - St. Louis CITY SC",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLS-TBDAway.us",
+      "name": "MLS - TBD Away",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLS-TBDHome.us",
+      "name": "MLS - TBD Home",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLS-TorontoFC.us",
+      "name": "MLS - Toronto FC",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MLS-VancouverWhitecaps.us",
+      "name": "MLS - Vancouver Whitecaps",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NBA-Philadelphia76ers.us",
+      "name": "NBA - Philadelphia 76ers",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NBA-MilwaukeeBucks.us",
+      "name": "NBA - Milwaukee Bucks",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NBA-ChicagoBulls.us",
+      "name": "NBA - Chicago Bulls",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NBA-ClevelandCavaliers.us",
+      "name": "NBA - Cleveland Cavaliers",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NBA-BostonCeltics.us",
+      "name": "NBA - Boston Celtics",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NBA-LAClippers.us",
+      "name": "NBA - LA Clippers",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NBA-MemphisGrizzlies.us",
+      "name": "NBA - Memphis Grizzlies",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NBA-AtlantaHawks.us",
+      "name": "NBA - Atlanta Hawks",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NBA-MiamiHeat.us",
+      "name": "NBA - Miami Heat",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NBA-CharlotteHornets.us",
+      "name": "NBA - Charlotte Hornets",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NBA-UtahJazz.us",
+      "name": "NBA - Utah Jazz",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NBA-SacramentoKings.us",
+      "name": "NBA - Sacramento Kings",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NBA-NewYorkKnicks.us",
+      "name": "NBA - New York Knicks",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NBA-LosAngelesLakers.us",
+      "name": "NBA - Los Angeles Lakers",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NBA-OrlandoMagic.us",
+      "name": "NBA - Orlando Magic",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NBA-DallasMavericks.us",
+      "name": "NBA - Dallas Mavericks",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NBA-BrooklynNets.us",
+      "name": "NBA - Brooklyn Nets",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NBA-DenverNuggets.us",
+      "name": "NBA - Denver Nuggets",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NBA-IndianaPacers.us",
+      "name": "NBA - Indiana Pacers",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NBA-NewOrleansPelicans.us",
+      "name": "NBA - New Orleans Pelicans",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NBA-DetroitPistons.us",
+      "name": "NBA - Detroit Pistons",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NBA-TorontoRaptors.us",
+      "name": "NBA - Toronto Raptors",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NBA-HoustonRockets.us",
+      "name": "NBA - Houston Rockets",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NBA-SanAntonioSpurs.us",
+      "name": "NBA - San Antonio Spurs",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NBA-PhoenixSuns.us",
+      "name": "NBA - Phoenix Suns",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NBA-OklahomaCityThunder.us",
+      "name": "NBA - Oklahoma City Thunder",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NBA-MinnesotaTimberwolves.us",
+      "name": "NBA - Minnesota Timberwolves",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NBA-PortlandTrailBlazers.us",
+      "name": "NBA - Portland Trail Blazers",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NBA-GoldenStateWarriors.us",
+      "name": "NBA - Golden State Warriors",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NBA-WashingtonWizards.us",
+      "name": "NBA - Washington Wizards",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NFL-SanFrancisco49ers.us",
+      "name": "NFL - San Francisco 49ers",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NFL-ChicagoBears.us",
+      "name": "NFL - Chicago Bears",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NFL-CincinnatiBengals.us",
+      "name": "NFL - Cincinnati Bengals",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NFL-BuffaloBills.us",
+      "name": "NFL - Buffalo Bills",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NFL-DenverBroncos.us",
+      "name": "NFL - Denver Broncos",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NFL-ClevelandBrowns.us",
+      "name": "NFL - Cleveland Browns",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NFL-TampaBayBuccaneers.us",
+      "name": "NFL - Tampa Bay Buccaneers",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NFL-ArizonaCardinals.us",
+      "name": "NFL - Arizona Cardinals",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NFL-LosAngelesChargers.us",
+      "name": "NFL - Los Angeles Chargers",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NFL-KansasCityChiefs.us",
+      "name": "NFL - Kansas City Chiefs",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NFL-IndianapolisColts.us",
+      "name": "NFL - Indianapolis Colts",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NFL-WashingtonCommanders.us",
+      "name": "NFL - Washington Commanders",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NFL-DallasCowboys.us",
+      "name": "NFL - Dallas Cowboys",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NFL-MiamiDolphins.us",
+      "name": "NFL - Miami Dolphins",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NFL-PhiladelphiaEagles.us",
+      "name": "NFL - Philadelphia Eagles",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NFL-AtlantaFalcons.us",
+      "name": "NFL - Atlanta Falcons",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NFL-NewYorkGiants.us",
+      "name": "NFL - New York Giants",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NFL-JacksonvilleJaguars.us",
+      "name": "NFL - Jacksonville Jaguars",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NFL-NewYorkJets.us",
+      "name": "NFL - New York Jets",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NFL-DetroitLions.us",
+      "name": "NFL - Detroit Lions",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NFL-GreenBayPackers.us",
+      "name": "NFL - Green Bay Packers",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NFL-CarolinaPanthers.us",
+      "name": "NFL - Carolina Panthers",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NFL-NewEnglandPatriots.us",
+      "name": "NFL - New England Patriots",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NFL-LasVegasRaiders.us",
+      "name": "NFL - Las Vegas Raiders",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NFL-LosAngelesRams.us",
+      "name": "NFL - Los Angeles Rams",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NFL-BaltimoreRavens.us",
+      "name": "NFL - Baltimore Ravens",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NFL-NewOrleansSaints.us",
+      "name": "NFL - New Orleans Saints",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NFL-SeattleSeahawks.us",
+      "name": "NFL - Seattle Seahawks",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NFL-PittsburghSteelers.us",
+      "name": "NFL - Pittsburgh Steelers",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NFL-HoustonTexans.us",
+      "name": "NFL - Houston Texans",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NFL-TennesseeTitans.us",
+      "name": "NFL - Tennessee Titans",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NFL-MinnesotaVikings.us",
+      "name": "NFL - Minnesota Vikings",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NHL-ColoradoAvalanche.us",
+      "name": "NHL - Colorado Avalanche",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NHL-ChicagoBlackhawks.us",
+      "name": "NHL - Chicago Blackhawks",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NHL-ColumbusBlueJackets.us",
+      "name": "NHL - Columbus Blue Jackets",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NHL-St.LouisBlues.us",
+      "name": "NHL - St. Louis Blues",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NHL-BostonBruins.us",
+      "name": "NHL - Boston Bruins",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NHL-MontrealCanadiens.us",
+      "name": "NHL - Montreal Canadiens",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NHL-VancouverCanucks.us",
+      "name": "NHL - Vancouver Canucks",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NHL-WashingtonCapitals.us",
+      "name": "NHL - Washington Capitals",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NHL-NewJerseyDevils.us",
+      "name": "NHL - New Jersey Devils",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NHL-AnaheimDucks.us",
+      "name": "NHL - Anaheim Ducks",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NHL-CalgaryFlames.us",
+      "name": "NHL - Calgary Flames",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NHL-PhiladelphiaFlyers.us",
+      "name": "NHL - Philadelphia Flyers",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NHL-VegasGoldenKnights.us",
+      "name": "NHL - Vegas Golden Knights",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NHL-CarolinaHurricanes.us",
+      "name": "NHL - Carolina Hurricanes",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NHL-NewYorkIslanders.us",
+      "name": "NHL - New York Islanders",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NHL-WinnipegJets.us",
+      "name": "NHL - Winnipeg Jets",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NHL-LosAngelesKings.us",
+      "name": "NHL - Los Angeles Kings",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NHL-SeattleKraken.us",
+      "name": "NHL - Seattle Kraken",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NHL-TampaBayLightning.us",
+      "name": "NHL - Tampa Bay Lightning",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NHL-UtahMammoth.us",
+      "name": "NHL - Utah Mammoth",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NHL-TorontoMapleLeafs.us",
+      "name": "NHL - Toronto Maple Leafs",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NHL-EdmontonOilers.us",
+      "name": "NHL - Edmonton Oilers",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NHL-FloridaPanthers.us",
+      "name": "NHL - Florida Panthers",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NHL-PittsburghPenguins.us",
+      "name": "NHL - Pittsburgh Penguins",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NHL-NashvillePredators.us",
+      "name": "NHL - Nashville Predators",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NHL-NewYorkRangers.us",
+      "name": "NHL - New York Rangers",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NHL-DetroitRedWings.us",
+      "name": "NHL - Detroit Red Wings",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NHL-BuffaloSabres.us",
+      "name": "NHL - Buffalo Sabres",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NHL-OttawaSenators.us",
+      "name": "NHL - Ottawa Senators",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NHL-SanJoseSharks.us",
+      "name": "NHL - San Jose Sharks",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NHL-DallasStars.us",
+      "name": "NHL - Dallas Stars",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NHL-MinnesotaWild.us",
+      "name": "NHL - Minnesota Wild",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "MMA-UFC.us",
+      "name": "UFC - Ultimate Fighting Championship",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "UFL-ColumbusAviators.us",
+      "name": "UFL - Columbus Aviators",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "UFL-St.LouisBattlehawks.us",
+      "name": "UFL - St. Louis Battlehawks",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "UFL-DCDEFENDERS.us",
+      "name": "UFL - DC DEFENDERS",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "UFL-HoustonGamblers.us",
+      "name": "UFL - Houston Gamblers",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "UFL-LouisvilleKings.us",
+      "name": "UFL - Louisville Kings",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "UFL-DallasRenegades.us",
+      "name": "UFL - Dallas Renegades",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "UFL-BirminghamStallions.us",
+      "name": "UFL - Birmingham Stallions",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "UFL-OrlandoStorm.us",
+      "name": "UFL - Orlando Storm",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "WNBA-LasVegasAces.us",
+      "name": "WNBA - Las Vegas Aces",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "WNBA-AtlantaDream.us",
+      "name": "WNBA - Atlanta Dream",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "WNBA-IndianaFever.us",
+      "name": "WNBA - Indiana Fever",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "WNBA-PortlandFire.us",
+      "name": "WNBA - Portland Fire",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "WNBA-NewYorkLiberty.us",
+      "name": "WNBA - New York Liberty",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "WNBA-MinnesotaLynx.us",
+      "name": "WNBA - Minnesota Lynx",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "WNBA-PhoenixMercury.us",
+      "name": "WNBA - Phoenix Mercury",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "WNBA-WashingtonMystics.us",
+      "name": "WNBA - Washington Mystics",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "WNBA-ChicagoSky.us",
+      "name": "WNBA - Chicago Sky",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "WNBA-LosAngelesSparks.us",
+      "name": "WNBA - Los Angeles Sparks",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "WNBA-SeattleStorm.us",
+      "name": "WNBA - Seattle Storm",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "WNBA-TorontoTempo.us",
+      "name": "WNBA - Toronto Tempo",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "WNBA-GoldenStateValkyries.us",
+      "name": "WNBA - Golden State Valkyries",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "WNBA-DallasWings.us",
+      "name": "WNBA - Dallas Wings",
+      "feed": "US_SPORTS1"
+    },
+    {
+      "id": "NBA.League.Pass.6.HD.us2",
+      "name": "NBA League Pass 6 HD",
+      "feed": "US2"
+    },
+    {
+      "id": "NBA.League.Pass.10.us2",
+      "name": "NBA League Pass 10",
+      "feed": "US2"
+    },
+    {
+      "id": "MLB.Network.HD.us2",
+      "name": "MLB Network HD",
+      "feed": "US2"
+    },
+    {
+      "id": "ROOT.Sports.Northwest.HD.us2",
+      "name": "ROOT Sports Northwest HD",
+      "feed": "US2"
+    },
+    {
+      "id": "NBA.League.Pass.9.us2",
+      "name": "NBA League Pass 9",
+      "feed": "US2"
+    },
+    {
+      "id": "USA.Network.HD.(Pacific).us2",
+      "name": "USA Network HD (Pacific)",
+      "feed": "US2"
+    },
+    {
+      "id": "NBA.League.Pass.4.HD.us2",
+      "name": "NBA League Pass 4 HD",
+      "feed": "US2"
+    },
+    {
+      "id": "ATN.Cricket.Plus.us2",
+      "name": "ATN Cricket Plus",
+      "feed": "US2"
+    },
+    {
+      "id": "MLB.Network.HD.Alternate.us2",
+      "name": "MLB Network HD Alternate",
+      "feed": "US2"
+    },
+    {
+      "id": "Fight.Network.us2",
+      "name": "Fight Network",
+      "feed": "US2"
+    },
+    {
+      "id": "ESPN.Deportes.HD.us2",
+      "name": "ESPN Deportes HD",
+      "feed": "US2"
+    },
+    {
+      "id": "NBC.Sports.California.Plus.us2",
+      "name": "NBC Sports California Plus",
+      "feed": "US2"
+    },
+    {
+      "id": "Yes.Network.us2",
+      "name": "Yes Network",
+      "feed": "US2"
+    },
+    {
+      "id": "NBC.Sports.HD.1.us2",
+      "name": "NBC Sports HD 1",
+      "feed": "US2"
+    },
+    {
+      "id": "MSG.SportsZone.us2",
+      "name": "MSG SportsZone",
+      "feed": "US2"
+    },
+    {
+      "id": "NFL.RedZone.HD.us2",
+      "name": "NFL RedZone HD",
+      "feed": "US2"
+    },
+    {
+      "id": "NBA.League.Pass.2.HD.us2",
+      "name": "NBA League Pass 2 HD",
+      "feed": "US2"
+    },
+    {
+      "id": "TyC.Sports.Internacional.USA.us2",
+      "name": "TyC Sports Internacional USA",
+      "feed": "US2"
+    },
+    {
+      "id": "NBA.League.Pass.2.us2",
+      "name": "NBA League Pass 2",
+      "feed": "US2"
+    },
+    {
+      "id": "FS1.Fox.Sports.1.HD.us2",
+      "name": "FS1 Fox Sports 1 HD",
+      "feed": "US2"
+    },
+    {
+      "id": "MSG.Plus.-.Syracuse.us2",
+      "name": "MSG Plus - Syracuse",
+      "feed": "US2"
+    },
+    {
+      "id": "NBA.League.Pass.4.us2",
+      "name": "NBA League Pass 4",
+      "feed": "US2"
+    },
+    {
+      "id": "NBA.League.Pass.1.us2",
+      "name": "NBA League Pass 1",
+      "feed": "US2"
+    },
+    {
+      "id": "NBC.Sports.California.Outer.Market.us2",
+      "name": "NBC Sports California Outer Market",
+      "feed": "US2"
+    },
+    {
+      "id": "MSG.National.us2",
+      "name": "MSG National",
+      "feed": "US2"
+    },
+    {
+      "id": "NBA.League.Pass.6.us2",
+      "name": "NBA League Pass 6",
+      "feed": "US2"
+    },
+    {
+      "id": "NBC.Sports.California.Plus.3.us2",
+      "name": "NBC Sports California Plus 3",
+      "feed": "US2"
+    },
+    {
+      "id": "Marquee.Sports.Network.HD.us2",
+      "name": "Marquee Sports Network HD",
+      "feed": "US2"
+    },
+    {
+      "id": "NBA.League.Pass.9.HD.us2",
+      "name": "NBA League Pass 9 HD",
+      "feed": "US2"
+    },
+    {
+      "id": "ESPN.HD.us2",
+      "name": "ESPN HD",
+      "feed": "US2"
+    },
+    {
+      "id": "MSG.Sportsnet.Zone.1.HD.us2",
+      "name": "MSG Sportsnet Zone 1 HD",
+      "feed": "US2"
+    },
+    {
+      "id": "NBC.Sports.Bay.Area.Plus.us2",
+      "name": "NBC Sports Bay Area Plus",
+      "feed": "US2"
+    },
+    {
+      "id": "Willow.Cricket.HD.us2",
+      "name": "Willow Cricket HD",
+      "feed": "US2"
+    },
+    {
+      "id": "UNIVERSO.HD.us2",
+      "name": "UNIVERSO HD",
+      "feed": "US2"
+    },
+    {
+      "id": "CHSN.Chicago.Sports.Network.us2",
+      "name": "CHSN Chicago Sports Network",
+      "feed": "US2"
+    },
+    {
+      "id": "Root.Sports.Northwest.Plus.us2",
+      "name": "Root Sports Northwest Plus",
+      "feed": "US2"
+    },
+    {
+      "id": "MSG.Zone.1.us2",
+      "name": "MSG Zone 1",
+      "feed": "US2"
+    },
+    {
+      "id": "Tennis.Channel.HD.us2",
+      "name": "Tennis Channel HD",
+      "feed": "US2"
+    },
+    {
+      "id": "New.England.Sports.Network.HD.us2",
+      "name": "New England Sports Network HD",
+      "feed": "US2"
+    },
+    {
+      "id": "TUDN.us2",
+      "name": "TUDN",
+      "feed": "US2"
+    },
+    {
+      "id": "NFL.Network.HD.us2",
+      "name": "NFL Network HD",
+      "feed": "US2"
+    },
+    {
+      "id": "Altitude.Sports.2.HD.us2",
+      "name": "Altitude Sports 2 HD",
+      "feed": "US2"
+    },
+    {
+      "id": "CBS.Sports.Golazo.Network.us2",
+      "name": "CBS Sports Golazo Network",
+      "feed": "US2"
+    },
+    {
+      "id": "NHL.Network.HD.us2",
+      "name": "NHL Network HD",
+      "feed": "US2"
+    },
+    {
+      "id": "DirecTV.Sports.Mix.us2",
+      "name": "DirecTV Sports Mix",
+      "feed": "US2"
+    },
+    {
+      "id": "FS2.Fox.Sports.2.HD.us2",
+      "name": "FS2 Fox Sports 2 HD",
+      "feed": "US2"
+    },
+    {
+      "id": "NESN+.New.England.Sports.Network.Plus.us2",
+      "name": "NESN+ New England Sports Network Plus",
+      "feed": "US2"
+    },
+    {
+      "id": "SNY.SportsNet.New.York.HD.us2",
+      "name": "SNY SportsNet New York HD",
+      "feed": "US2"
+    },
+    {
+      "id": "DIRECTV.Sports.MixHD.us2",
+      "name": "DIRECTV Sports MixHD",
+      "feed": "US2"
+    },
+    {
+      "id": "NBC.Sports.Philadelphia.Plus.us2",
+      "name": "NBC Sports Philadelphia Plus",
+      "feed": "US2"
+    },
+    {
+      "id": "NBC.Sports.Philadelphia.HD.us2",
+      "name": "NBC Sports Philadelphia HD",
+      "feed": "US2"
+    },
+    {
+      "id": "SEC.Network.HD.us2",
+      "name": "SEC Network HD",
+      "feed": "US2"
+    },
+    {
+      "id": "SportsNet.Pittsburgh.Plus.us2",
+      "name": "SportsNet Pittsburgh Plus",
+      "feed": "US2"
+    },
+    {
+      "id": "MSG.Plus.us2",
+      "name": "MSG Plus",
+      "feed": "US2"
+    },
+    {
+      "id": "USA.Network.HD.us2",
+      "name": "USA Network HD",
+      "feed": "US2"
+    },
+    {
+      "id": "Yes.Network.Overflow.us2",
+      "name": "Yes Network Overflow",
+      "feed": "US2"
+    },
+    {
+      "id": "Marquee.Sports.Network.Overflow.us2",
+      "name": "Marquee Sports Network Overflow",
+      "feed": "US2"
+    },
+    {
+      "id": "MASN2.-.Mid.Atlantic.Sports.Network.2.HD.us2",
+      "name": "MASN2 - Mid Atlantic Sports Network 2 HD",
+      "feed": "US2"
+    },
+    {
+      "id": "Ryz.Sports.Network.us2",
+      "name": "Ryz Sports Network",
+      "feed": "US2"
+    },
+    {
+      "id": "Fox.Soccer.Plus.HD.us2",
+      "name": "Fox Soccer Plus HD",
+      "feed": "US2"
+    },
+    {
+      "id": "NBC.Sports.Northwest.Streaming.us2",
+      "name": "NBC Sports Northwest Streaming",
+      "feed": "US2"
+    },
+    {
+      "id": "Big.Ten.Network.HD.us2",
+      "name": "Big Ten Network HD",
+      "feed": "US2"
+    },
+    {
+      "id": "Willow.2.Xtra.us2",
+      "name": "Willow 2 Xtra",
+      "feed": "US2"
+    },
+    {
+      "id": "NBA.League.Pass.3.HD.us2",
+      "name": "NBA League Pass 3 HD",
+      "feed": "US2"
+    },
+    {
+      "id": "NBC.Sports.Bay.Area.Outer.Market.us2",
+      "name": "NBC Sports Bay Area Outer Market",
+      "feed": "US2"
+    },
+    {
+      "id": "NBA.League.Pass.7.HD.us2",
+      "name": "NBA League Pass 7 HD",
+      "feed": "US2"
+    },
+    {
+      "id": "Altitude.Sports.us2",
+      "name": "Altitude Sports",
+      "feed": "US2"
+    },
+    {
+      "id": "SportsNet.Pittsburgh.HD.us2",
+      "name": "SportsNet Pittsburgh HD",
+      "feed": "US2"
+    },
+    {
+      "id": "NBA.League.Pass.8.us2",
+      "name": "NBA League Pass 8",
+      "feed": "US2"
+    },
+    {
+      "id": "NBA.League.Pass.5.us2",
+      "name": "NBA League Pass 5",
+      "feed": "US2"
+    },
+    {
+      "id": "Spectrum.SportsNet.LA.Dodgers.HD.us2",
+      "name": "Spectrum SportsNet LA Dodgers HD",
+      "feed": "US2"
+    },
+    {
+      "id": "NBC.Sports.Boston.Outer.Market.us2",
+      "name": "NBC Sports Boston Outer Market",
+      "feed": "US2"
+    },
+    {
+      "id": "NBA.League.Pass.8.HD.us2",
+      "name": "NBA League Pass 8 HD",
+      "feed": "US2"
+    },
+    {
+      "id": "NBA.League.Pass.5.HD.us2",
+      "name": "NBA League Pass 5 HD",
+      "feed": "US2"
+    },
+    {
+      "id": "Origin.Sports.us2",
+      "name": "Origin Sports",
+      "feed": "US2"
+    },
+    {
+      "id": "Golf.Channel.HD.us2",
+      "name": "Golf Channel HD",
+      "feed": "US2"
+    },
+    {
+      "id": "NBA.League.Pass.3.us2",
+      "name": "NBA League Pass 3",
+      "feed": "US2"
+    },
+    {
+      "id": "NBA.League.Pass.7.us2",
+      "name": "NBA League Pass 7",
+      "feed": "US2"
+    },
+    {
+      "id": "GOL.TV.us2",
+      "name": "GOL TV",
+      "feed": "US2"
+    },
+    {
+      "id": "MSG.Plus.(Zone.2).us2",
+      "name": "MSG Plus (Zone 2)",
+      "feed": "US2"
+    },
+    {
+      "id": "NBC.Sports.Now.us2",
+      "name": "NBC Sports Now",
+      "feed": "US2"
+    },
+    {
+      "id": "DirecTV.-.MLB.Extra.Innings.-.MLBEI.us2",
+      "name": "DirecTV - MLB Extra Innings - MLBEI",
+      "feed": "US2"
+    },
+    {
+      "id": "MSG.Sportsnet.Zone.3.(MSG.WNY).us2",
+      "name": "MSG Sportsnet Zone 3 (MSG WNY)",
+      "feed": "US2"
+    },
+    {
+      "id": "MSG.Zone.3.HD.us2",
+      "name": "MSG Zone 3 HD",
+      "feed": "US2"
+    },
+    {
+      "id": "Spectrum.SportsNet.Lakers.HD.us2",
+      "name": "Spectrum SportsNet Lakers HD",
+      "feed": "US2"
+    },
+    {
+      "id": "Arizona.Family.Sports.us2",
+      "name": "Arizona Family Sports",
+      "feed": "US2"
+    },
+    {
+      "id": "Gulf.Coast.Sports.and.Entertainment.Network.us2",
+      "name": "Gulf Coast Sports and Entertainment Network",
+      "feed": "US2"
+    },
+    {
+      "id": "Big.Ten.Network.Overflow.HD.us2",
+      "name": "Big Ten Network Overflow HD",
+      "feed": "US2"
+    },
+    {
+      "id": "NBC.Sports.Bay.Area.HD.us2",
+      "name": "NBC Sports Bay Area HD",
+      "feed": "US2"
+    },
+    {
+      "id": "NBC.Sports.HD.2.us2",
+      "name": "NBC Sports HD 2",
+      "feed": "US2"
+    },
+    {
+      "id": "NBA.TV.HD.us2",
+      "name": "NBA TV HD",
+      "feed": "US2"
+    },
+    {
+      "id": "ACC.Network.us2",
+      "name": "ACC Network",
+      "feed": "US2"
+    },
+    {
+      "id": "MSG.Sportsnet.2.Zone.1.us2",
+      "name": "MSG Sportsnet 2 Zone 1",
+      "feed": "US2"
+    },
+    {
+      "id": "VSIN.Vegas.Sports.and.Information.Network.us2",
+      "name": "VSIN Vegas Sports and Information Network",
+      "feed": "US2"
+    },
+    {
+      "id": "Next.Level.Sports.HD.us2",
+      "name": "Next Level Sports HD",
+      "feed": "US2"
+    },
+    {
+      "id": "NBA.League.Pass/MLS.Direct.Kick.HDTV.us2",
+      "name": "NBA League Pass/MLS Direct Kick HDTV",
+      "feed": "US2"
+    },
+    {
+      "id": "beIN.Sports.En.Español.HD.us2",
+      "name": "beIN Sports En Español HD",
+      "feed": "US2"
+    },
+    {
+      "id": "CBS.Sports.HQ.us2",
+      "name": "CBS Sports HQ",
+      "feed": "US2"
+    },
+    {
+      "id": "MSG.(Alt..feed).-.MSG2.OVERFLOW.us2",
+      "name": "MSG (Alt. feed) - MSG2 OVERFLOW",
+      "feed": "US2"
+    },
+    {
+      "id": "WWE.Network.us2",
+      "name": "WWE Network",
+      "feed": "US2"
+    },
+    {
+      "id": "Big.Ten.Network.Overflow.us2",
+      "name": "Big Ten Network Overflow",
+      "feed": "US2"
+    },
+    {
+      "id": "MASN.-.Mid.Atlantic.Sports.Network.us2",
+      "name": "MASN - Mid Atlantic Sports Network",
+      "feed": "US2"
+    },
+    {
+      "id": "MGM+.Marquee.HD.us2",
+      "name": "MGM+ Marquee HD",
+      "feed": "US2"
+    },
+    {
+      "id": "NFL.SUNDAY.TICKET.RED.ZONE.us2",
+      "name": "NFL SUNDAY TICKET RED ZONE",
+      "feed": "US2"
+    },
+    {
+      "id": "NBC.Sports.HD.3.us2",
+      "name": "NBC Sports HD 3",
+      "feed": "US2"
+    },
+    {
+      "id": "Monumental.Sports.Network.HD.us2",
+      "name": "Monumental Sports Network HD",
+      "feed": "US2"
+    },
+    {
+      "id": "CBS.Sports.Network.HD.us2",
+      "name": "CBS Sports Network HD",
+      "feed": "US2"
+    },
+    {
+      "id": "Monumental.Sports.Network.Outer.Market.us2",
+      "name": "Monumental Sports Network Outer Market",
+      "feed": "US2"
+    },
+    {
+      "id": "NBC.Sports.4K.us2",
+      "name": "NBC Sports 4K",
+      "feed": "US2"
+    },
+    {
+      "id": "HBCUGO.SPORTS.us2",
+      "name": "HBCUGO SPORTS",
+      "feed": "US2"
+    },
+    {
+      "id": "Fox.Sports.4K.us2",
+      "name": "Fox Sports 4K",
+      "feed": "US2"
+    },
+    {
+      "id": "beIN.Sports.USA.HD.us2",
+      "name": "beIN Sports USA HD",
+      "feed": "US2"
+    },
+    {
+      "id": "Monumental.Sports.Network.2.HD.us2",
+      "name": "Monumental Sports Network 2 HD",
+      "feed": "US2"
+    },
+    {
+      "id": "NBC.Sports.Boston.HD.us2",
+      "name": "NBC Sports Boston HD",
+      "feed": "US2"
+    },
+    {
+      "id": "NBC.Sports.California.SAT.us2",
+      "name": "NBC Sports California HD",
+      "feed": "US2"
+    },
+    {
+      "id": "MSG.Sportsnet.2.HD.us2",
+      "name": "MSG Sportsnet 2 HD",
+      "feed": "US2"
+    },
+    {
+      "id": "MLB.Network.Strike.Zone.HD.us2",
+      "name": "MLB Network Strike Zone HD",
+      "feed": "US2"
+    },
+    {
+      "id": "AFN.sports.us2",
+      "name": "AFN sports",
+      "feed": "US2"
+    },
+    {
+      "id": "beINSports1.au",
+      "name": "beIN Sports 1",
+      "feed": "AU1"
+    },
+    {
+      "id": "beINSports2.au",
+      "name": "beIN Sports 2",
+      "feed": "AU1"
+    },
+    {
+      "id": "beINSports3.au",
+      "name": "beIN Sports 3",
+      "feed": "AU1"
+    },
+    {
+      "id": "beINSportsXtra.au",
+      "name": "beIN Sports Xtra",
+      "feed": "AU1"
+    },
+    {
+      "id": "FoxCricket.au",
+      "name": "Fox Cricket",
+      "feed": "AU1"
+    },
+    {
+      "id": "FoxSports503.au",
+      "name": "Fox Sports 503",
+      "feed": "AU1"
+    },
+    {
+      "id": "FoxSports505.au",
+      "name": "Fox Sports 505",
+      "feed": "AU1"
+    },
+    {
+      "id": "FoxSports506.au",
+      "name": "Fox Sports 506",
+      "feed": "AU1"
+    },
+    {
+      "id": "FoxSportsMore.au",
+      "name": "Fox Sports More",
+      "feed": "AU1"
+    },
+    {
+      "id": "ESPN.au",
+      "name": "ESPN",
+      "feed": "AU1"
+    },
+    {
+      "id": "SkyRacing1.au",
+      "name": "Sky Racing 1",
+      "feed": "AU1"
+    },
+    {
+      "id": "SkyRacing2.au",
+      "name": "Sky Racing 2",
+      "feed": "AU1"
+    },
+    {
+      "id": "Racingcom.au",
+      "name": "Racing.com",
+      "feed": "AU1"
+    },
+    {
+      "id": "FoxSportsNews.au",
+      "name": "Fox Sports News",
+      "feed": "AU1"
+    },
+    {
+      "id": "WWE.CHANNEL.za",
+      "name": "WWE CHANNEL",
+      "feed": "ZA1"
+    },
+    {
+      "id": "SS.Events.za",
+      "name": "SS Events",
+      "feed": "ZA1"
+    },
+    {
+      "id": "SS.Premier.League.za",
+      "name": "SS Premier League",
+      "feed": "ZA1"
+    },
+    {
+      "id": "SS.La.Liga.za",
+      "name": "SS La Liga",
+      "feed": "ZA1"
+    },
+    {
+      "id": "SS.Football.za",
+      "name": "SS Football",
+      "feed": "ZA1"
+    },
+    {
+      "id": "SS.Variety.1.za",
+      "name": "SS Variety 1",
+      "feed": "ZA1"
+    },
+    {
+      "id": "SS.Variety.2.za",
+      "name": "SS Variety 2",
+      "feed": "ZA1"
+    },
+    {
+      "id": "SS.Variety.3.za",
+      "name": "SS Variety 3",
+      "feed": "ZA1"
+    },
+    {
+      "id": "SS.Variety.4.za",
+      "name": "SS Variety 4",
+      "feed": "ZA1"
+    },
+    {
+      "id": "SS.Action.za",
+      "name": "SS Action",
+      "feed": "ZA1"
+    },
+    {
+      "id": "CRICKET.za",
+      "name": "CRICKET",
+      "feed": "ZA1"
+    },
+    {
+      "id": "GOLF.za",
+      "name": "GOLF",
+      "feed": "ZA1"
+    },
+    {
+      "id": "TENNIS.za",
+      "name": "TENNIS",
+      "feed": "ZA1"
+    },
+    {
+      "id": "SuperSport.School.HD.za",
+      "name": "SuperSport School HD",
+      "feed": "ZA1"
+    },
+    {
+      "id": "ESPN.HD.za",
+      "name": "ESPN HD",
+      "feed": "ZA1"
+    },
+    {
+      "id": "ESPN.2.HD.za",
+      "name": "ESPN 2 HD",
+      "feed": "ZA1"
+    },
+    {
+      "id": "Racing.240.za",
+      "name": "Racing 240",
+      "feed": "ZA1"
+    },
+    {
+      "id": "ESPN..nz",
+      "name": "ESPN",
+      "feed": "NZ1"
+    },
+    {
+      "id": "Sky.Sport.1.nz",
+      "name": "Sky Sport 1",
+      "feed": "NZ1"
+    },
+    {
+      "id": "Sky.Sport.2.nz",
+      "name": "Sky Sport 2",
+      "feed": "NZ1"
+    },
+    {
+      "id": "Sky.Sport.3.nz",
+      "name": "Sky Sport 3",
+      "feed": "NZ1"
+    },
+    {
+      "id": "Sky.Sport.4.nz",
+      "name": "Sky Sport 4",
+      "feed": "NZ1"
+    },
+    {
+      "id": "Sky.Sport.5.nz",
+      "name": "Sky Sport 5",
+      "feed": "NZ1"
+    },
+    {
+      "id": "Sky.Sport.6.nz",
+      "name": "Sky Sport 6",
+      "feed": "NZ1"
+    },
+    {
+      "id": "Sky.Sport.7.nz",
+      "name": "Sky Sport 7",
+      "feed": "NZ1"
+    },
+    {
+      "id": "Sky.Sport.8.nz",
+      "name": "Sky Sport 8",
+      "feed": "NZ1"
+    },
+    {
+      "id": "Sky.Sport.9.nz",
+      "name": "Sky Sport 9",
+      "feed": "NZ1"
+    },
+    {
+      "id": "Sky.Sport.Premier.League.nz",
+      "name": "Sky Sport Premier League",
+      "feed": "NZ1"
+    },
+    {
+      "id": "Sky.Sport.Select.nz",
+      "name": "Sky Sport Select",
+      "feed": "NZ1"
+    },
+    {
+      "id": "AD.Sports.1.HD.ae",
+      "name": "AD Sports 1 HD",
+      "feed": "AE1"
+    },
+    {
+      "id": "AD.Sports.2.HD.ae",
+      "name": "AD Sports 2 HD",
+      "feed": "AE1"
+    },
+    {
+      "id": "Sharjah.Sports.HD.ae",
+      "name": "Sharjah Sports HD",
+      "feed": "AE1"
+    },
+    {
+      "id": "KSA.sports.1.ae",
+      "name": "KSA sports 1",
+      "feed": "AE1"
+    },
+    {
+      "id": "KSA.sports.2.HD.ae",
+      "name": "KSA sports 2 HD",
+      "feed": "AE1"
+    },
+    {
+      "id": "beIN.Sports.HD.ae",
+      "name": "beIN Sports HD",
+      "feed": "AE1"
+    },
+    {
+      "id": "beIN.Sports.News.ae",
+      "name": "beIN Sports News",
+      "feed": "AE1"
+    },
+    {
+      "id": "Palestine.Sport.ae",
+      "name": "Palestine Sport",
+      "feed": "AE1"
+    },
+    {
+      "id": "Jordan.Sport.HD.ae",
+      "name": "Jordan Sport HD",
+      "feed": "AE1"
+    },
+    {
+      "id": "KSA.Sports.3.HD.ae",
+      "name": "KSA Sports 3 HD",
+      "feed": "AE1"
+    },
+    {
+      "id": "Kuwait.Sport.HD.ae",
+      "name": "Kuwait Sport HD",
+      "feed": "AE1"
+    },
+    {
+      "id": "Kuwait.TV.Sport.Plus.HD.ae",
+      "name": "Kuwait TV Sport Plus HD",
+      "feed": "AE1"
+    },
+    {
+      "id": "Oman.TV.Sport.HD.ae",
+      "name": "Oman TV Sport HD",
+      "feed": "AE1"
+    },
+    {
+      "id": "On.Time.Sports.HD.ae",
+      "name": "On Time Sports HD",
+      "feed": "AE1"
+    },
+    {
+      "id": "On.Time.Sport.2.HD.ae",
+      "name": "On Time Sport 2 HD",
+      "feed": "AE1"
+    },
+    {
+      "id": "Nile.Sport.ae",
+      "name": "Nile Sport",
+      "feed": "AE1"
+    },
+    {
+      "id": "Libya.Sport.ae",
+      "name": "Libya Sport",
+      "feed": "AE1"
+    },
+    {
+      "id": "Libya.Sport.2.HD.ae",
+      "name": "Libya Sport 2 HD",
+      "feed": "AE1"
+    },
+    {
+      "id": "Al.Iraqiya.Sport.HD.ae",
+      "name": "Al Iraqiya Sport HD",
+      "feed": "AE1"
+    },
+    {
+      "id": "Cricket.Gold.ae",
+      "name": "Cricket Gold",
+      "feed": "AE1"
+    },
+    {
+      "id": "Sports.First.ae",
+      "name": "Sports First",
+      "feed": "AE1"
+    },
+    {
+      "id": "en:.Abu.Dhabi.Sports.1.ae",
+      "name": "en: Abu Dhabi Sports 1",
+      "feed": "AE1"
+    },
+    {
+      "id": "en:.Abu.Dhabi.Sports.2.ae",
+      "name": "en: Abu Dhabi Sports 2",
+      "feed": "AE1"
+    },
+    {
+      "id": "en:.Abu.Dhabi.Sports.HDR.ae",
+      "name": "en: Abu Dhabi Sports HDR",
+      "feed": "AE1"
+    },
+    {
+      "id": "en:.STARZPLAY.Sports.1.ae",
+      "name": "en: STARZPLAY Sports 1",
+      "feed": "AE1"
+    },
+    {
+      "id": "en:.STARZPLAY.Sports.2.ae",
+      "name": "en: STARZPLAY Sports 2",
+      "feed": "AE1"
+    },
+    {
+      "id": "en:.STARZPLAY.Sports.3.ae",
+      "name": "en: STARZPLAY Sports 3",
+      "feed": "AE1"
+    },
+    {
+      "id": "en:.STARZPLAY.Cricket.ae",
+      "name": "en: STARZPLAY Cricket",
+      "feed": "AE1"
+    },
+    {
+      "id": "en:.STARZPLAY.Golf.ae",
+      "name": "en: STARZPLAY Golf",
+      "feed": "AE1"
+    },
+    {
+      "id": "en:.AD.Sports.Extra.ae",
+      "name": "en: AD Sports Extra",
+      "feed": "AE1"
+    },
+    {
+      "id": "en:.DAZN.Ringside.ae",
+      "name": "en: DAZN Ringside",
+      "feed": "AE1"
+    },
+    {
+      "id": "en:.AD.Fight.ae",
+      "name": "en: AD Fight",
+      "feed": "AE1"
+    },
+    {
+      "id": "ar:.STARZPLAY.Sports.3.ae",
+      "name": "ar: STARZPLAY Sports 3",
+      "feed": "AE1"
+    },
+    {
+      "id": "Dubai.Sports.2.ae",
+      "name": "Dubai Sports 2",
+      "feed": "AE1"
+    },
+    {
+      "id": "Dubai.Racing.2.ae",
+      "name": "Dubai Racing 2",
+      "feed": "AE1"
+    },
+    {
+      "id": "Dubai.Sports.1.ae",
+      "name": "Dubai Sports 1",
+      "feed": "AE1"
+    },
+    {
+      "id": "Dubai.Racing.1.ae",
+      "name": "Dubai Racing 1",
+      "feed": "AE1"
+    },
+    {
+      "id": "4K-HDR-200x200-1_AR.bein",
+      "name": "4K-HDR-200x200-1_AR",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "4K-HDR-200x200-1_EN.bein",
+      "name": "4K-HDR-200x200-1_EN",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "4k_DIGITAL_Mono_AR.bein",
+      "name": "4k_DIGITAL_Mono_AR",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "4k_DIGITAL_Mono_EN.bein",
+      "name": "4k_DIGITAL_Mono_EN",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "Alkass_1_AR.bein",
+      "name": "Alkass_1_AR",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "Alkass_1_EN.bein",
+      "name": "Alkass_1_EN",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "Alkass_2_AR.bein",
+      "name": "Alkass_2_AR",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "Alkass_2_EN.bein",
+      "name": "Alkass_2_EN",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "Alkass_3_AR.bein",
+      "name": "Alkass_3_AR",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "Alkass_3_EN.bein",
+      "name": "Alkass_3_EN",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "Alkass_4_AR.bein",
+      "name": "Alkass_4_AR",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "Alkass_4_EN.bein",
+      "name": "Alkass_4_EN",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "Alkass_5_AR.bein",
+      "name": "Alkass_5_AR",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "Alkass_5_EN.bein",
+      "name": "Alkass_5_EN",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "Alkass_6_AR.bein",
+      "name": "Alkass_6_AR",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "Alkass_6_EN.bein",
+      "name": "Alkass_6_EN",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "Alkass_7_AR.bein",
+      "name": "Alkass_7_AR",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "Alkass_7_EN.bein",
+      "name": "Alkass_7_EN",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "Alkass_8_AR.bein",
+      "name": "Alkass_8_AR",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "Alkass_8_EN.bein",
+      "name": "Alkass_8_EN",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "NEWS_DIGITAL_Mono_AR.bein",
+      "name": "NEWS_DIGITAL_Mono_AR",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "NEWS_DIGITAL_Mono_EN.bein",
+      "name": "NEWS_DIGITAL_Mono_EN",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "NEW_beIN-SPORTS-MAX-05_AR.bein",
+      "name": "NEW_beIN-SPORTS-MAX-05_AR",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "NEW_beIN-SPORTS-MAX-06_AR.bein",
+      "name": "NEW_beIN-SPORTS-MAX-06_AR",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "beIN_SPORTS1_DIGITAL_Mono_AR.bein",
+      "name": "beIN_SPORTS1_DIGITAL_Mono_AR",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "beIN_SPORTS1_DIGITAL_Mono_EN.bein",
+      "name": "beIN_SPORTS1_DIGITAL_Mono_EN",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "beIN_SPORTS1_ENGLISH_Digital_Mono_AR.bein",
+      "name": "beIN_SPORTS1_ENGLISH_Digital_Mono_AR",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "beIN_SPORTS1_ENGLISH_Digital_Mono_EN.bein",
+      "name": "beIN_SPORTS1_ENGLISH_Digital_Mono_EN",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "beIN_SPORTS1_FRENCH_Digital_Mono_AR.bein",
+      "name": "beIN_SPORTS1_FRENCH_Digital_Mono_AR",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "beIN_SPORTS1_FRENCH_Digital_Mono_EN.bein",
+      "name": "beIN_SPORTS1_FRENCH_Digital_Mono_EN",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "beIN_SPORTS2_DIGITAL_Mono_AR.bein",
+      "name": "beIN_SPORTS2_DIGITAL_Mono_AR",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "beIN_SPORTS2_DIGITAL_Mono_EN.bein",
+      "name": "beIN_SPORTS2_DIGITAL_Mono_EN",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "beIN_SPORTS2_ENGLISH_Digital_Mono_AR.bein",
+      "name": "beIN_SPORTS2_ENGLISH_Digital_Mono_AR",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "beIN_SPORTS2_ENGLISH_Digital_Mono_EN.bein",
+      "name": "beIN_SPORTS2_ENGLISH_Digital_Mono_EN",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "beIN_SPORTS2_FRENCH_Digital_Mono_AR.bein",
+      "name": "beIN_SPORTS2_FRENCH_Digital_Mono_AR",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "beIN_SPORTS2_FRENCH_Digital_Mono_EN.bein",
+      "name": "beIN_SPORTS2_FRENCH_Digital_Mono_EN",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "beIN_SPORTS3_DIGITAL_Mono_AR.bein",
+      "name": "beIN_SPORTS3_DIGITAL_Mono_AR",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "beIN_SPORTS3_DIGITAL_Mono_EN.bein",
+      "name": "beIN_SPORTS3_DIGITAL_Mono_EN",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "beIN_SPORTS4_DIGITAL_Mono_AR.bein",
+      "name": "beIN_SPORTS4_DIGITAL_Mono_AR",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "beIN_SPORTS4_DIGITAL_Mono_EN.bein",
+      "name": "beIN_SPORTS4_DIGITAL_Mono_EN",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "beIN_SPORTS5_DIGITAL_Mono_AR.bein",
+      "name": "beIN_SPORTS5_DIGITAL_Mono_AR",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "beIN_SPORTS5_DIGITAL_Mono_EN.bein",
+      "name": "beIN_SPORTS5_DIGITAL_Mono_EN",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "beIN_SPORTS66_DIGITAL_Mono-01_EN.bein",
+      "name": "beIN_SPORTS66_DIGITAL_Mono-01_EN",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "beIN_SPORTS6_DIGITAL_Mono-d-1_AR.bein",
+      "name": "beIN_SPORTS6_DIGITAL_Mono-d-1_AR",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "beIN_SPORTS7_DIGITAL_Mono_AR.bein",
+      "name": "beIN_SPORTS7_DIGITAL_Mono_AR",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "beIN_SPORTS7_DIGITAL_Mono_EN.bein",
+      "name": "beIN_SPORTS7_DIGITAL_Mono_EN",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "beIN_SPORTS_MAX1_DIGITAL_Mono_AR.bein",
+      "name": "beIN_SPORTS_MAX1_DIGITAL_Mono_AR",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "beIN_SPORTS_MAX1_DIGITAL_Mono_EN.bein",
+      "name": "beIN_SPORTS_MAX1_DIGITAL_Mono_EN",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "beIN_SPORTS_MAX2_DIGITAL_Mono_AR.bein",
+      "name": "beIN_SPORTS_MAX2_DIGITAL_Mono_AR",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "beIN_SPORTS_MAX2_DIGITAL_Mono_EN.bein",
+      "name": "beIN_SPORTS_MAX2_DIGITAL_Mono_EN",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "beIN_SPORTS_MAX3_DIGITAL_Mono_AR.bein",
+      "name": "beIN_SPORTS_MAX3_DIGITAL_Mono_AR",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "beIN_SPORTS_MAX3_DIGITAL_Mono_EN.bein",
+      "name": "beIN_SPORTS_MAX3_DIGITAL_Mono_EN",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "beIN_SPORTS_MAX4_DIGITAL_Mono_AR.bein",
+      "name": "beIN_SPORTS_MAX4_DIGITAL_Mono_AR",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "beIN_SPORTS_MAX4_DIGITAL_Mono_EN.bein",
+      "name": "beIN_SPORTS_MAX4_DIGITAL_Mono_EN",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "beIN_SPORTS_MAX5_DIGITAL_Mono_EN.bein",
+      "name": "beIN_SPORTS_MAX5_DIGITAL_Mono_EN",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "beIN_SPORTS_MAX6_DIGITAL_Mono_EN.bein",
+      "name": "beIN_SPORTS_MAX6_DIGITAL_Mono_EN",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "beIN_SPORTS_XTRA1_Digital_Mono_AR.bein",
+      "name": "beIN_SPORTS_XTRA1_Digital_Mono_AR",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "beIN_SPORTS_XTRA1_Digital_Mono_EN.bein",
+      "name": "beIN_SPORTS_XTRA1_Digital_Mono_EN",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "beIN_SPORTS_XTRA2_Digital_Mono_AR.bein",
+      "name": "beIN_SPORTS_XTRA2_Digital_Mono_AR",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "beIN_SPORTS_XTRA2_Digital_Mono_EN.bein",
+      "name": "beIN_SPORTS_XTRA2_Digital_Mono_EN",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "beIN_SPORTS_XTRA_04_bein.com_AR.bein",
+      "name": "beIN_SPORTS_XTRA_04_bein.com_AR",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "beIN_SPORTS_XTRA_04_bein.com_EN.bein",
+      "name": "beIN_SPORTS_XTRA_04_bein.com_EN",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "beIN_SPORTS_XTRA_05_bein.com_AR.bein",
+      "name": "beIN_SPORTS_XTRA_05_bein.com_AR",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "beIN_SPORTS_XTRA_05_bein.com_EN.bein",
+      "name": "beIN_SPORTS_XTRA_05_bein.com_EN",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "beIN_SPORTS_XTRA_06_bein.com_AR.bein",
+      "name": "beIN_SPORTS_XTRA_06_bein.com_AR",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "beIN_SPORTS_XTRA_06_bein.com_EN.bein",
+      "name": "beIN_SPORTS_XTRA_06_bein.com_EN",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "beIN_SPORTS_XTRA_07_bein.com_AR.bein",
+      "name": "beIN_SPORTS_XTRA_07_bein.com_AR",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "beIN_SPORTS_XTRA_07_bein.com_EN.bein",
+      "name": "beIN_SPORTS_XTRA_07_bein.com_EN",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "beIN_SPORTS_XTRA_08_Bein.com_AR.bein",
+      "name": "beIN_SPORTS_XTRA_08_Bein.com_AR",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "beIN_SPORTS_XTRA_08_Bein.com_EN.bein",
+      "name": "beIN_SPORTS_XTRA_08_Bein.com_EN",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "beIN_SPORTS_XTRA_Digital_09_Bein.com_AR.bein",
+      "name": "beIN_SPORTS_XTRA_Digital_09_Bein.com_AR",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "beIN_SPORTS_XTRA_Digital_09_Bein.com_EN.bein",
+      "name": "beIN_SPORTS_XTRA_Digital_09_Bein.com_EN",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "bein_SPORTS_FTA_DIGITAL_Mono_AR.bein",
+      "name": "bein_SPORTS_FTA_DIGITAL_Mono_AR",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "bein_SPORTS_FTA_DIGITAL_Mono_EN.bein",
+      "name": "bein_SPORTS_FTA_DIGITAL_Mono_EN",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "logos-_beINSPORTS8_AR.bein",
+      "name": "logos-_beINSPORTS8_AR",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "logos-_beINSPORTS8_EN.bein",
+      "name": "logos-_beINSPORTS8_EN",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "logos-_beINSPORTS9_AR.bein",
+      "name": "logos-_beINSPORTS9_AR",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "logos-_beINSPORTS9_EN.bein",
+      "name": "logos-_beINSPORTS9_EN",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "logos-_beINSPORTSXTRA3_AR.bein",
+      "name": "logos-_beINSPORTSXTRA3_AR",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "logos-_beINSPORTSXTRA3_EN.bein",
+      "name": "logos-_beINSPORTSXTRA3_EN",
+      "feed": "BEIN1"
+    },
+    {
+      "id": "SPORT1.de",
+      "name": "SPORT1",
+      "feed": "DE1"
+    },
+    {
+      "id": "SPORT1+.de",
+      "name": "SPORT1+",
+      "feed": "DE1"
+    },
+    {
+      "id": "Eurosport.1.de",
+      "name": "Eurosport 1",
+      "feed": "DE1"
+    },
+    {
+      "id": "Eurosport.2.de",
+      "name": "Eurosport 2",
+      "feed": "DE1"
+    },
+    {
+      "id": "EXTREME.SPORTS.de",
+      "name": "EXTREME SPORTS",
+      "feed": "DE1"
+    },
+    {
+      "id": "sportdigital.Fussball.de",
+      "name": "sportdigital Fussball",
+      "feed": "DE1"
+    },
+    {
+      "id": "DAZN.de",
+      "name": "DAZN",
+      "feed": "DE1"
+    },
+    {
+      "id": "Auto.Motor.Sport.de",
+      "name": "Auto Motor Sport",
+      "feed": "DE1"
+    },
+    {
+      "id": "More.than.Sports.TV.de",
+      "name": "More than Sports TV",
+      "feed": "DE1"
+    },
+    {
+      "id": "BBC.One.de",
+      "name": "BBC One",
+      "feed": "DE1"
+    },
+    {
+      "id": "Canal+.Sport.de",
+      "name": "Canal+ Sport",
+      "feed": "DE1"
+    },
+    {
+      "id": "ORF.SPORT.+.de",
+      "name": "ORF SPORT +",
+      "feed": "DE1"
+    },
+    {
+      "id": "Sky.Sport.Bundesliga.de",
+      "name": "Sky Sport Bundesliga",
+      "feed": "DE1"
+    },
+    {
+      "id": "Sky.Sport.News.de",
+      "name": "Sky Sport News",
+      "feed": "DE1"
+    },
+    {
+      "id": "Sky.Sport.F1.de",
+      "name": "Sky Sport F1",
+      "feed": "DE1"
+    },
+    {
+      "id": "Sky.Sport.Premier.League.de",
+      "name": "Sky Sport Premier League",
+      "feed": "DE1"
+    },
+    {
+      "id": "Sky.Sport.Golf.de",
+      "name": "Sky Sport Golf",
+      "feed": "DE1"
+    },
+    {
+      "id": "Sky.Sport.Mix.de",
+      "name": "Sky Sport Mix",
+      "feed": "DE1"
+    },
+    {
+      "id": "Sky.Sport.Tennis.de",
+      "name": "Sky Sport Tennis",
+      "feed": "DE1"
+    },
+    {
+      "id": "Sky.Sport.Top.Event.de",
+      "name": "Sky Sport Top Event",
+      "feed": "DE1"
+    },
+    {
+      "id": "Sky.Sport.Austria.de",
+      "name": "Sky Sport Austria",
+      "feed": "DE1"
+    },
+    {
+      "id": "DAZN.1.de",
+      "name": "DAZN 1",
+      "feed": "DE1"
+    },
+    {
+      "id": "DAZN.2.de",
+      "name": "DAZN 2",
+      "feed": "DE1"
+    },
+    {
+      "id": "Sky.Sport.UHD.de",
+      "name": "Sky Sport UHD",
+      "feed": "DE1"
+    },
+    {
+      "id": "Sky.Sport.Austria.1.HD.de",
+      "name": "Sky Sport Austria 1 HD",
+      "feed": "DE1"
+    },
+    {
+      "id": "Sky.Sport.Austria.2.HD.de",
+      "name": "Sky Sport Austria 2 HD",
+      "feed": "DE1"
+    },
+    {
+      "id": "Sky.Sport.Austria.3.HD.de",
+      "name": "Sky Sport Austria 3 HD",
+      "feed": "DE1"
+    },
+    {
+      "id": "Sky.Sport.Austria.4.HD.de",
+      "name": "Sky Sport Austria 4 HD",
+      "feed": "DE1"
+    },
+    {
+      "id": "Sky.Sport.Austria.5.HD.de",
+      "name": "Sky Sport Austria 5 HD",
+      "feed": "DE1"
+    },
+    {
+      "id": "Sky.Sport.Austria.6.HD.de",
+      "name": "Sky Sport Austria 6 HD",
+      "feed": "DE1"
+    },
+    {
+      "id": "Sky.Sport.Austria.7.HD.de",
+      "name": "Sky Sport Austria 7 HD",
+      "feed": "DE1"
+    },
+    {
+      "id": "Sky.Sport.Bundesliga.UHD.de",
+      "name": "Sky Sport Bundesliga UHD",
+      "feed": "DE1"
+    },
+    {
+      "id": "Sky.Sport.Bundesliga.1.de",
+      "name": "Sky Sport Bundesliga 1",
+      "feed": "DE1"
+    },
+    {
+      "id": "Sky.Sport.Bundesliga.2.de",
+      "name": "Sky Sport Bundesliga 2",
+      "feed": "DE1"
+    },
+    {
+      "id": "Sky.Sport.Bundesliga.3.de",
+      "name": "Sky Sport Bundesliga 3",
+      "feed": "DE1"
+    },
+    {
+      "id": "Sky.Sport.Bundesliga.4.de",
+      "name": "Sky Sport Bundesliga 4",
+      "feed": "DE1"
+    },
+    {
+      "id": "Sky.Sport.Bundesliga.5.de",
+      "name": "Sky Sport Bundesliga 5",
+      "feed": "DE1"
+    },
+    {
+      "id": "Sky.Sport.Bundesliga.6.de",
+      "name": "Sky Sport Bundesliga 6",
+      "feed": "DE1"
+    },
+    {
+      "id": "Sky.Sport.Bundesliga.7.de",
+      "name": "Sky Sport Bundesliga 7",
+      "feed": "DE1"
+    },
+    {
+      "id": "Sky.Sport.Bundesliga.8.de",
+      "name": "Sky Sport Bundesliga 8",
+      "feed": "DE1"
+    },
+    {
+      "id": "Sky.Sport.Bundesliga.9.de",
+      "name": "Sky Sport Bundesliga 9",
+      "feed": "DE1"
+    },
+    {
+      "id": "Sky.Sport.Bundesliga.10.de",
+      "name": "Sky Sport Bundesliga 10",
+      "feed": "DE1"
+    },
+    {
+      "id": "Sky.Sport.1.de",
+      "name": "Sky Sport 1",
+      "feed": "DE1"
+    },
+    {
+      "id": "Sky.Sport.2.de",
+      "name": "Sky Sport 2",
+      "feed": "DE1"
+    },
+    {
+      "id": "Sky.Sport.3.de",
+      "name": "Sky Sport 3",
+      "feed": "DE1"
+    },
+    {
+      "id": "Sky.Sport.4.de",
+      "name": "Sky Sport 4",
+      "feed": "DE1"
+    },
+    {
+      "id": "Sky.Sport.5.de",
+      "name": "Sky Sport 5",
+      "feed": "DE1"
+    },
+    {
+      "id": "Sky.Sport.6.de",
+      "name": "Sky Sport 6",
+      "feed": "DE1"
+    },
+    {
+      "id": "Sky.Sport.7.de",
+      "name": "Sky Sport 7",
+      "feed": "DE1"
+    },
+    {
+      "id": "Sky.Sport.8.de",
+      "name": "Sky Sport 8",
+      "feed": "DE1"
+    },
+    {
+      "id": "Sky.Sport.9.de",
+      "name": "Sky Sport 9",
+      "feed": "DE1"
+    },
+    {
+      "id": "Sky.Sport.10.de",
+      "name": "Sky Sport 10",
+      "feed": "DE1"
+    },
+    {
+      "id": "Sport.1.-.myTeamTV.de",
+      "name": "Sport 1 - myTeamTV",
+      "feed": "DE1"
+    },
+    {
+      "id": "Sport.2.-.myTeamTV.de",
+      "name": "Sport 2 - myTeamTV",
+      "feed": "DE1"
+    },
+    {
+      "id": "Sport.3.-.myTeamTV.de",
+      "name": "Sport 3 - myTeamTV",
+      "feed": "DE1"
+    },
+    {
+      "id": "Sport.4.-.myTeamTV.de",
+      "name": "Sport 4 - myTeamTV",
+      "feed": "DE1"
+    },
+    {
+      "id": "Sport.5.-.myTeamTV.de",
+      "name": "Sport 5 - myTeamTV",
+      "feed": "DE1"
+    },
+    {
+      "id": "Sport.6.-.myTeamTV.de",
+      "name": "Sport 6 - myTeamTV",
+      "feed": "DE1"
+    },
+    {
+      "id": "Sport.7.-.myTeamTV.de",
+      "name": "Sport 7 - myTeamTV",
+      "feed": "DE1"
+    },
+    {
+      "id": "Sport.8.-.myTeamTV.de",
+      "name": "Sport 8 - myTeamTV",
+      "feed": "DE1"
+    },
+    {
+      "id": "Sport.9.-.myTeamTV.de",
+      "name": "Sport 9 - myTeamTV",
+      "feed": "DE1"
+    },
+    {
+      "id": "Sport.10.-.myTeamTV.de",
+      "name": "Sport 10 - myTeamTV",
+      "feed": "DE1"
+    },
+    {
+      "id": "Sport.11.-.myTeamTV.de",
+      "name": "Sport 11 - myTeamTV",
+      "feed": "DE1"
+    },
+    {
+      "id": "Sport.12.-.myTeamTV.de",
+      "name": "Sport 12 - myTeamTV",
+      "feed": "DE1"
+    },
+    {
+      "id": "Sport.13.-.myTeamTV.de",
+      "name": "Sport 13 - myTeamTV",
+      "feed": "DE1"
+    },
+    {
+      "id": "Sport.14.-.myTeamTV.de",
+      "name": "Sport 14 - myTeamTV",
+      "feed": "DE1"
+    },
+    {
+      "id": "Sport.15.-.myTeamTV.de",
+      "name": "Sport 15 - myTeamTV",
+      "feed": "DE1"
+    },
+    {
+      "id": "Sport.16.-.myTeamTV.de",
+      "name": "Sport 16 - myTeamTV",
+      "feed": "DE1"
+    },
+    {
+      "id": "Sport.17.-.myTeamTV.de",
+      "name": "Sport 17 - myTeamTV",
+      "feed": "DE1"
+    },
+    {
+      "id": "Sport.18.-.myTeamTV.de",
+      "name": "Sport 18 - myTeamTV",
+      "feed": "DE1"
+    },
+    {
+      "id": "MS.Sport.de",
+      "name": "MS Sport",
+      "feed": "DE1"
+    },
+    {
+      "id": "DAZN.1.Bar.es",
+      "name": "DAZN 1 Bar",
+      "feed": "ES1"
+    },
+    {
+      "id": "DAZN.1.es",
+      "name": "DAZN 1",
+      "feed": "ES1"
+    },
+    {
+      "id": "DAZN.2.Bar.es",
+      "name": "DAZN 2 Bar",
+      "feed": "ES1"
+    },
+    {
+      "id": "DAZN.2.es",
+      "name": "DAZN 2",
+      "feed": "ES1"
+    },
+    {
+      "id": "DAZN.3.es",
+      "name": "DAZN 3",
+      "feed": "ES1"
+    },
+    {
+      "id": "DAZN.4.es",
+      "name": "DAZN 4",
+      "feed": "ES1"
+    },
+    {
+      "id": "DAZN.F1.es",
+      "name": "DAZN F1",
+      "feed": "ES1"
+    },
+    {
+      "id": "DAZN.LaLiga.2.es",
+      "name": "DAZN LaLiga 2",
+      "feed": "ES1"
+    },
+    {
+      "id": "DAZN.LaLiga.es",
+      "name": "DAZN LaLiga",
+      "feed": "ES1"
+    },
+    {
+      "id": "Eurosport.1.es",
+      "name": "Eurosport 1",
+      "feed": "ES1"
+    },
+    {
+      "id": "Eurosport.2.es",
+      "name": "Eurosport 2",
+      "feed": "ES1"
+    },
+    {
+      "id": "Movistar.Deportes.1.es",
+      "name": "Movistar Deportes 1",
+      "feed": "ES1"
+    },
+    {
+      "id": "Movistar.Deportes.2.es",
+      "name": "Movistar Deportes 2",
+      "feed": "ES1"
+    },
+    {
+      "id": "Movistar.Deportes.3.es",
+      "name": "Movistar Deportes 3",
+      "feed": "ES1"
+    },
+    {
+      "id": "Movistar.Golf.2.es",
+      "name": "Movistar Golf 2",
+      "feed": "ES1"
+    },
+    {
+      "id": "Movistar.Golf.es",
+      "name": "Movistar Golf",
+      "feed": "ES1"
+    },
+    {
+      "id": "Movistar.Liga.de.Campeones.2.es",
+      "name": "Movistar Liga de Campeones 2",
+      "feed": "ES1"
+    },
+    {
+      "id": "Movistar.Liga.de.Campeones.3.es",
+      "name": "Movistar Liga de Campeones 3",
+      "feed": "ES1"
+    },
+    {
+      "id": "Movistar.Liga.de.Campeones.4.es",
+      "name": "Movistar Liga de Campeones 4",
+      "feed": "ES1"
+    },
+    {
+      "id": "Movistar.Liga.de.Campeones.es",
+      "name": "Movistar Liga de Campeones",
+      "feed": "ES1"
+    },
+    {
+      "id": "Movistar.Plus+.es",
+      "name": "Movistar Plus+",
+      "feed": "ES1"
+    },
+    {
+      "id": "Astro.Arena.my",
+      "name": "Astro Arena",
+      "feed": "MY1"
+    },
+    {
+      "id": "Astro.Arena.2.my",
+      "name": "Astro Arena 2",
+      "feed": "MY1"
+    },
+    {
+      "id": "Astro.Sports.UHD.my",
+      "name": "Astro Sports UHD",
+      "feed": "MY1"
+    },
+    {
+      "id": "Astro.Football.my",
+      "name": "Astro Football",
+      "feed": "MY1"
+    },
+    {
+      "id": "Astro.Sports.Plus.my",
+      "name": "Astro Sports Plus",
+      "feed": "MY1"
+    },
+    {
+      "id": "beIN.SPORTS.1.my",
+      "name": "beIN SPORTS 1",
+      "feed": "MY1"
+    },
+    {
+      "id": "beIN.SPORTS.2.my",
+      "name": "beIN SPORTS 2",
+      "feed": "MY1"
+    },
+    {
+      "id": "beIN.SPORTS.3.my",
+      "name": "beIN SPORTS 3",
+      "feed": "MY1"
+    },
+    {
+      "id": "EUROSPORT.my",
+      "name": "EUROSPORT",
+      "feed": "MY1"
+    },
+    {
+      "id": "W-Sport.my",
+      "name": "W-Sport",
+      "feed": "MY1"
+    },
+    {
+      "id": "WWE.Network.my",
+      "name": "WWE Network",
+      "feed": "MY1"
+    },
+    {
+      "id": "Golf.Channel.my",
+      "name": "Golf Channel",
+      "feed": "MY1"
+    },
+    {
+      "id": "Astro.Cricket.my",
+      "name": "Astro Cricket",
+      "feed": "MY1"
+    },
+    {
+      "id": "Premier.Sports.Rugby.my",
+      "name": "Premier Sports Rugby",
+      "feed": "MY1"
+    },
+    {
+      "id": "Arena.Sport.Mozaik.hr",
+      "name": "Arena Sport Mozaik",
+      "feed": "HR1"
+    },
+    {
+      "id": "Arena.Sport.1.HD.hr",
+      "name": "Arena Sport 1 HD",
+      "feed": "HR1"
+    },
+    {
+      "id": "Arena.Sport.2.HD.hr",
+      "name": "Arena Sport 2 HD",
+      "feed": "HR1"
+    },
+    {
+      "id": "Arena.Sport.3.HD.hr",
+      "name": "Arena Sport 3 HD",
+      "feed": "HR1"
+    },
+    {
+      "id": "Arena.Sport.4.HD.hr",
+      "name": "Arena Sport 4 HD",
+      "feed": "HR1"
+    },
+    {
+      "id": "Arena.Sport.5.HD.hr",
+      "name": "Arena Sport 5 HD",
+      "feed": "HR1"
+    },
+    {
+      "id": "Arena.Sport.6.HD.hr",
+      "name": "Arena Sport 6 HD",
+      "feed": "HR1"
+    },
+    {
+      "id": "Arena.Sport.7.HD.hr",
+      "name": "Arena Sport 7 HD",
+      "feed": "HR1"
+    },
+    {
+      "id": "Arena.Sport.8.HD.hr",
+      "name": "Arena Sport 8 HD",
+      "feed": "HR1"
+    },
+    {
+      "id": "Arena.Sport.9.HD.hr",
+      "name": "Arena Sport 9 HD",
+      "feed": "HR1"
+    },
+    {
+      "id": "Arena.Sport.10.HD.hr",
+      "name": "Arena Sport 10 HD",
+      "feed": "HR1"
+    },
+    {
+      "id": "Eurosport.1.hr",
+      "name": "Eurosport 1",
+      "feed": "HR1"
+    },
+    {
+      "id": "Eurosport.2.hr",
+      "name": "Eurosport 2",
+      "feed": "HR1"
+    },
+    {
+      "id": "Arena.Fight.hr",
+      "name": "Arena Fight",
+      "feed": "HR1"
+    },
+    {
+      "id": "Extreme.Sports.hr",
+      "name": "Extreme Sports",
+      "feed": "HR1"
+    },
+    {
+      "id": "Arena.Fight.HD.(RS).rs",
+      "name": "Arena Fight HD (RS)",
+      "feed": "RS1"
+    },
+    {
+      "id": "Arena.Fight.rs",
+      "name": "Arena Fight",
+      "feed": "RS1"
+    },
+    {
+      "id": "Arena.Sport.1.HD.(RS).rs",
+      "name": "Arena Sport 1 HD (RS)",
+      "feed": "RS1"
+    },
+    {
+      "id": "Arena.Sport.1.rs",
+      "name": "Arena Sport 1",
+      "feed": "RS1"
+    },
+    {
+      "id": "Arena.Sport.10.HD.(RS).rs",
+      "name": "Arena Sport 10 HD (RS)",
+      "feed": "RS1"
+    },
+    {
+      "id": "Arena.Sport.10.rs",
+      "name": "Arena Sport 10",
+      "feed": "RS1"
+    },
+    {
+      "id": "Arena.Sport.1X2.HD.(RS).rs",
+      "name": "Arena Sport 1X2 HD (RS)",
+      "feed": "RS1"
+    },
+    {
+      "id": "Arena.Sport.1x2..rs",
+      "name": "Arena Sport 1x2",
+      "feed": "RS1"
+    },
+    {
+      "id": "Arena.Sport.2.HD.(RS).rs",
+      "name": "Arena Sport 2 HD (RS)",
+      "feed": "RS1"
+    },
+    {
+      "id": "Arena.Sport.2.rs",
+      "name": "Arena Sport 2",
+      "feed": "RS1"
+    },
+    {
+      "id": "Arena.Sport.3.HD.(RS).rs",
+      "name": "Arena Sport 3 HD (RS)",
+      "feed": "RS1"
+    },
+    {
+      "id": "Arena.Sport.3.rs",
+      "name": "Arena Sport 3",
+      "feed": "RS1"
+    },
+    {
+      "id": "Arena.Sport.4.HD.(RS).rs",
+      "name": "Arena Sport 4 HD (RS)",
+      "feed": "RS1"
+    },
+    {
+      "id": "Arena.Sport.4.rs",
+      "name": "Arena Sport 4",
+      "feed": "RS1"
+    },
+    {
+      "id": "Arena.Sport.5.HD.(RS).rs",
+      "name": "Arena Sport 5 HD (RS)",
+      "feed": "RS1"
+    },
+    {
+      "id": "Arena.Sport.5.rs",
+      "name": "Arena Sport 5",
+      "feed": "RS1"
+    },
+    {
+      "id": "Arena.Sport.6.HD.(RS).rs",
+      "name": "Arena Sport 6 HD (RS)",
+      "feed": "RS1"
+    },
+    {
+      "id": "Arena.Sport.6.rs",
+      "name": "Arena Sport 6",
+      "feed": "RS1"
+    },
+    {
+      "id": "Arena.Sport.7.HD.(RS).rs",
+      "name": "Arena Sport 7 HD (RS)",
+      "feed": "RS1"
+    },
+    {
+      "id": "Arena.Sport.7.rs",
+      "name": "Arena Sport 7",
+      "feed": "RS1"
+    },
+    {
+      "id": "Arena.Sport.8.HD.(RS).rs",
+      "name": "Arena Sport 8 HD (RS)",
+      "feed": "RS1"
+    },
+    {
+      "id": "Arena.Sport.8.rs",
+      "name": "Arena Sport 8",
+      "feed": "RS1"
+    },
+    {
+      "id": "Arena.Sport.9.HD.(RS).rs",
+      "name": "Arena Sport 9 HD (RS)",
+      "feed": "RS1"
+    },
+    {
+      "id": "Arena.Sport.9.rs",
+      "name": "Arena Sport 9",
+      "feed": "RS1"
+    },
+    {
+      "id": "Eurosport..4K.rs",
+      "name": "Eurosport  4K",
+      "feed": "RS1"
+    },
+    {
+      "id": "Eurosport.1.HD.(RS).rs",
+      "name": "Eurosport 1 HD (RS)",
+      "feed": "RS1"
+    },
+    {
+      "id": "Eurosport.1.HD.rs",
+      "name": "Eurosport 1 HD",
+      "feed": "RS1"
+    },
+    {
+      "id": "Eurosport.2.HD.(RS).rs",
+      "name": "Eurosport 2 HD (RS)",
+      "feed": "RS1"
+    },
+    {
+      "id": "Eurosport.2.HD.rs",
+      "name": "Eurosport 2 HD",
+      "feed": "RS1"
+    },
+    {
+      "id": "Eurosport.4K.IPTV.rs",
+      "name": "Eurosport 4K IPTV",
+      "feed": "RS1"
+    },
+    {
+      "id": "Fight.Box.rs",
+      "name": "Fight Box",
+      "feed": "RS1"
+    },
+    {
+      "id": "Fight.Network.rs",
+      "name": "Fight Network",
+      "feed": "RS1"
+    },
+    {
+      "id": "M4.Sport.HD.(RS).rs",
+      "name": "M4 Sport HD (RS)",
+      "feed": "RS1"
+    },
+    {
+      "id": "Marquee.TV.(RS).rs",
+      "name": "Marquee TV (RS)",
+      "feed": "RS1"
+    },
+    {
+      "id": "NBA.TV.HD.(RS).rs",
+      "name": "NBA TV HD (RS)",
+      "feed": "RS1"
+    },
+    {
+      "id": "Trace.Sport.Stars.HD.(RS).rs",
+      "name": "Trace Sport Stars HD (RS)",
+      "feed": "RS1"
+    },
+    {
+      "id": "beIN.SPORTS.HABER.HD.tr",
+      "name": "beIN SPORTS HABER HD",
+      "feed": "TR1"
+    },
+    {
+      "id": "EUROSPORT.1.HD.tr",
+      "name": "EUROSPORT 1 HD",
+      "feed": "TR1"
+    },
+    {
+      "id": "EUROSPORT.2.TR.HD.tr",
+      "name": "EUROSPORT 2 TR HD",
+      "feed": "TR1"
+    },
+    {
+      "id": "FOX.SPORTS.HD.tr",
+      "name": "FOX SPORTS HD",
+      "feed": "TR1"
+    },
+    {
+      "id": "TRACE.SPORT.STARS.HD.tr",
+      "name": "TRACE SPORT STARS HD",
+      "feed": "TR1"
+    },
+    {
+      "id": "beIN.SPORTS.1.tr",
+      "name": "beIN SPORTS 1",
+      "feed": "TR1"
+    },
+    {
+      "id": "beIN.SPORTS.2.tr",
+      "name": "beIN SPORTS 2",
+      "feed": "TR1"
+    },
+    {
+      "id": "beIN.SPORTS.3.tr",
+      "name": "beIN SPORTS 3",
+      "feed": "TR1"
+    },
+    {
+      "id": "beIN.SPORTS.4.tr",
+      "name": "beIN SPORTS 4",
+      "feed": "TR1"
+    },
+    {
+      "id": "beIN.SPORTS.MAX.1.tr",
+      "name": "beIN SPORTS MAX 1",
+      "feed": "TR1"
+    },
+    {
+      "id": "beIN.SPORTS.MAX.2.tr",
+      "name": "beIN SPORTS MAX 2",
+      "feed": "TR1"
+    },
+    {
+      "id": "SPORTS.TV.tr",
+      "name": "SPORTS TV",
+      "feed": "TR1"
+    },
+    {
+      "id": "Bein.Sports.Haber.tr",
+      "name": "Bein Sports Haber",
+      "feed": "TR1"
+    },
+    {
+      "id": "SPORT.TV1.HD.pt",
+      "name": "SPORT TV1 HD",
+      "feed": "PT1"
+    },
+    {
+      "id": "Eurosport.1.HD.pt",
+      "name": "Eurosport 1 HD",
+      "feed": "PT1"
+    },
+    {
+      "id": "SPORT.TV2.HD.pt",
+      "name": "SPORT TV2 HD",
+      "feed": "PT1"
+    },
+    {
+      "id": "SPORT.TV5.HD.pt",
+      "name": "SPORT TV5 HD",
+      "feed": "PT1"
+    },
+    {
+      "id": "SPORT.TV3.HD.pt",
+      "name": "SPORT TV3 HD",
+      "feed": "PT1"
+    },
+    {
+      "id": "Fight.Network.HD.pt",
+      "name": "Fight Network HD",
+      "feed": "PT1"
+    },
+    {
+      "id": "SPORT.TV4.HD.pt",
+      "name": "SPORT TV4 HD",
+      "feed": "PT1"
+    },
+    {
+      "id": "SPORT.TV+.HD.pt",
+      "name": "SPORT TV+ HD",
+      "feed": "PT1"
+    },
+    {
+      "id": "DAZN.3.pt",
+      "name": "DAZN 3",
+      "feed": "PT1"
+    },
+    {
+      "id": "DAZN.4.pt",
+      "name": "DAZN 4",
+      "feed": "PT1"
+    },
+    {
+      "id": "DAZN.5.pt",
+      "name": "DAZN 5",
+      "feed": "PT1"
+    },
+    {
+      "id": "DAZN.1.pt",
+      "name": "DAZN 1",
+      "feed": "PT1"
+    },
+    {
+      "id": "DAZN.2.pt",
+      "name": "DAZN 2",
+      "feed": "PT1"
+    },
+    {
+      "id": "Eurosport.2.HD.pt",
+      "name": "Eurosport 2 HD",
+      "feed": "PT1"
+    },
+    {
+      "id": "Sport.TV.6.HD.pt",
+      "name": "Sport TV 6 HD",
+      "feed": "PT1"
+    },
+    {
+      "id": "W-Sport.pt",
+      "name": "W-Sport",
+      "feed": "PT1"
+    },
+    {
+      "id": "Sport.TV.7.HD.pt",
+      "name": "Sport TV 7 HD",
+      "feed": "PT1"
+    },
+    {
+      "id": "Sky.Sport.Uno.it",
+      "name": "Sky Sport Uno",
+      "feed": "IT1"
+    },
+    {
+      "id": "Sky.Sport.Calcio.it",
+      "name": "Sky Sport Calcio",
+      "feed": "IT1"
+    },
+    {
+      "id": "Sky.Sport.Tennis.it",
+      "name": "Sky Sport Tennis",
+      "feed": "IT1"
+    },
+    {
+      "id": "Sky.Sport.Golf.it",
+      "name": "Sky Sport Golf",
+      "feed": "IT1"
+    },
+    {
+      "id": "Sky.Sport.F1.it",
+      "name": "Sky Sport F1",
+      "feed": "IT1"
+    },
+    {
+      "id": "Sky.Sport.MotoGP.it",
+      "name": "Sky Sport MotoGP",
+      "feed": "IT1"
+    },
+    {
+      "id": "Sky.Sport.NBA.it",
+      "name": "Sky Sport NBA",
+      "feed": "IT1"
+    },
+    {
+      "id": "Sky.Sport.Max.it",
+      "name": "Sky Sport Max",
+      "feed": "IT1"
+    },
+    {
+      "id": "Sky.Sport.Arena.it",
+      "name": "Sky Sport Arena",
+      "feed": "IT1"
+    },
+    {
+      "id": "Sky.Sport.Mix.it",
+      "name": "Sky Sport Mix",
+      "feed": "IT1"
+    },
+    {
+      "id": "Sky.Sport.Legend.it",
+      "name": "Sky Sport Legend",
+      "feed": "IT1"
+    },
+    {
+      "id": "Sky.Sport..251.it",
+      "name": "Sky Sport  251",
+      "feed": "IT1"
+    },
+    {
+      "id": "Sky.Sport..252.it",
+      "name": "Sky Sport  252",
+      "feed": "IT1"
+    },
+    {
+      "id": "Sky.Sport..253.it",
+      "name": "Sky Sport  253",
+      "feed": "IT1"
+    },
+    {
+      "id": "Sky.Sport..254.it",
+      "name": "Sky Sport  254",
+      "feed": "IT1"
+    },
+    {
+      "id": "Sky.Sport..255.it",
+      "name": "Sky Sport  255",
+      "feed": "IT1"
+    },
+    {
+      "id": "Sky.Sport..256.it",
+      "name": "Sky Sport  256",
+      "feed": "IT1"
+    },
+    {
+      "id": "Sky.Sport..257.it",
+      "name": "Sky Sport  257",
+      "feed": "IT1"
+    },
+    {
+      "id": "Sky.Sport..258.it",
+      "name": "Sky Sport  258",
+      "feed": "IT1"
+    },
+    {
+      "id": "Sky.Sport..259.it",
+      "name": "Sky Sport  259",
+      "feed": "IT1"
+    },
+    {
+      "id": "Sky.Sport.4K.it",
+      "name": "Sky Sport 4K",
+      "feed": "IT1"
+    },
+    {
+      "id": "ACI.Sport.Tv.it",
+      "name": "ACI Sport Tv",
+      "feed": "IT1"
+    },
+    {
+      "id": "RAI.Sport...227.it",
+      "name": "RAI Sport   227",
+      "feed": "IT1"
+    },
+    {
+      "id": "DAZN.1.it.it",
+      "name": "DAZN 1",
+      "feed": "IT1"
+    },
+    {
+      "id": "DAZN.2.it.it",
+      "name": "DAZN 2",
+      "feed": "IT1"
+    },
+    {
+      "id": "Eurosport.Italia.it",
+      "name": "Eurosport Italia",
+      "feed": "IT1"
+    },
+    {
+      "id": "Eurosport.2.Italia.it",
+      "name": "Eurosport 2 Italia",
+      "feed": "IT1"
+    },
+    {
+      "id": "Sky.Sport.24.it",
+      "name": "Sky Sport 24",
+      "feed": "IT1"
+    },
+    {
+      "id": "Magenta.Sport.HL.gr",
+      "name": "Magenta Sport HL",
+      "feed": "GR1"
+    },
+    {
+      "id": "Magenta.Sport.1.L.gr",
+      "name": "Magenta Sport 1 L",
+      "feed": "GR1"
+    },
+    {
+      "id": "Magenta.Sport.2.L.gr",
+      "name": "Magenta Sport 2 L",
+      "feed": "GR1"
+    },
+    {
+      "id": "Magenta.Sport.3.L.gr",
+      "name": "Magenta Sport 3 L",
+      "feed": "GR1"
+    },
+    {
+      "id": "Magenta.Sport.4.L.gr",
+      "name": "Magenta Sport 4 L",
+      "feed": "GR1"
+    },
+    {
+      "id": "Magenta.Sport.1.gr",
+      "name": "Magenta Sport 1",
+      "feed": "GR1"
+    },
+    {
+      "id": "Magenta.Sport.2.gr",
+      "name": "Magenta Sport 2",
+      "feed": "GR1"
+    },
+    {
+      "id": "Magenta.Sport.3.gr",
+      "name": "Magenta Sport 3",
+      "feed": "GR1"
+    },
+    {
+      "id": "Magenta.Sport.4.gr",
+      "name": "Magenta Sport 4",
+      "feed": "GR1"
+    },
+    {
+      "id": "Magenta.Sport.5.gr",
+      "name": "Magenta Sport 5",
+      "feed": "GR1"
+    },
+    {
+      "id": "Magenta.Sport.6.gr",
+      "name": "Magenta Sport 6",
+      "feed": "GR1"
+    },
+    {
+      "id": "Magenta.Sport.7.gr",
+      "name": "Magenta Sport 7",
+      "feed": "GR1"
+    },
+    {
+      "id": "Magenta.Sport.8.gr",
+      "name": "Magenta Sport 8",
+      "feed": "GR1"
+    },
+    {
+      "id": "Magenta.Sport.9.gr",
+      "name": "Magenta Sport 9",
+      "feed": "GR1"
+    },
+    {
+      "id": "Magenta.Sport.4K.gr",
+      "name": "Magenta Sport 4K",
+      "feed": "GR1"
+    },
+    {
+      "id": "NFL.Network.gr",
+      "name": "NFL Network",
+      "feed": "GR1"
+    },
+    {
+      "id": "Eurosport.1.HD.gr",
+      "name": "Eurosport 1 HD",
+      "feed": "GR1"
+    },
+    {
+      "id": "Eurosport.2.HD.gr",
+      "name": "Eurosport 2 HD",
+      "feed": "GR1"
+    },
+    {
+      "id": "Marquee.TV.HD.gr",
+      "name": "Marquee TV HD",
+      "feed": "GR1"
+    },
+    {
+      "id": "COSMOTE.History.HD.gr",
+      "name": "COSMOTE History HD",
+      "feed": "GR1"
+    },
+    {
+      "id": "COSMOTE.Cinema.Oscars.HD.gr",
+      "name": "COSMOTE Cinema Oscars HD",
+      "feed": "GR1"
+    },
+    {
+      "id": "Magenta.Cinema.1.HD.gr",
+      "name": "Magenta Cinema 1 HD",
+      "feed": "GR1"
+    },
+    {
+      "id": "Magenta.Cinema.2.HD.gr",
+      "name": "Magenta Cinema 2 HD",
+      "feed": "GR1"
+    },
+    {
+      "id": "Magenta.Cinema.3.HD.gr",
+      "name": "Magenta Cinema 3 HD",
+      "feed": "GR1"
+    },
+    {
+      "id": "Magenta.Series.HD.gr",
+      "name": "Magenta Series HD",
+      "feed": "GR1"
+    },
+    {
+      "id": "Magenta.Series.Marathon.gr",
+      "name": "Magenta Series Marathon",
+      "feed": "GR1"
+    },
+    {
+      "id": "COSMOTE.Sport.Highlights.HD.gr",
+      "name": "COSMOTE Sport Highlights HD",
+      "feed": "GR1"
+    },
+    {
+      "id": "COSMOTE.Sport.1.HD.gr",
+      "name": "COSMOTE Sport 1 HD",
+      "feed": "GR1"
+    },
+    {
+      "id": "COSMOTE.Sport.2.HD.gr",
+      "name": "COSMOTE Sport 2 HD",
+      "feed": "GR1"
+    },
+    {
+      "id": "COSMOTE.Sport.3.HD.gr",
+      "name": "COSMOTE Sport 3 HD",
+      "feed": "GR1"
+    },
+    {
+      "id": "COSMOTE.Sport.4.HD.gr",
+      "name": "COSMOTE Sport 4 HD",
+      "feed": "GR1"
+    },
+    {
+      "id": "COSMOTE.Sport.5.HD.gr",
+      "name": "COSMOTE Sport 5 HD",
+      "feed": "GR1"
+    },
+    {
+      "id": "COSMOTE.Sport.6.HD.gr",
+      "name": "COSMOTE Sport 6 HD",
+      "feed": "GR1"
+    },
+    {
+      "id": "COSMOTE.Sport.7.HD.gr",
+      "name": "COSMOTE Sport 7 HD",
+      "feed": "GR1"
+    },
+    {
+      "id": "COSMOTE.Sport.8.HD.gr",
+      "name": "COSMOTE Sport 8 HD",
+      "feed": "GR1"
+    },
+    {
+      "id": "COSMOTE.Sport.9.HD.gr",
+      "name": "COSMOTE Sport 9 HD",
+      "feed": "GR1"
+    },
+    {
+      "id": "COSMOTE.Sport.4K.gr",
+      "name": "COSMOTE Sport 4K",
+      "feed": "GR1"
+    },
+    {
+      "id": "ERT.SPORTS.1.LIVE.gr",
+      "name": "ERT SPORTS 1 LIVE",
+      "feed": "GR1"
+    },
+    {
+      "id": "Sports.1.gr",
+      "name": "Sports 1",
+      "feed": "GR1"
+    },
+    {
+      "id": "Sports.2.gr",
+      "name": "Sports 2",
+      "feed": "GR1"
+    },
+    {
+      "id": "Sports.3.gr",
+      "name": "Sports 3",
+      "feed": "GR1"
+    },
+    {
+      "id": "Fight.gr",
+      "name": "Fight",
+      "feed": "GR1"
+    },
+    {
+      "id": "Magenta.Sport.Start.HD.gr",
+      "name": "Magenta Sport Start HD",
+      "feed": "GR1"
+    },
+    {
+      "id": "SPORT.FM.TV.1.gr",
+      "name": "SPORT FM TV 1",
+      "feed": "GR1"
+    },
+    {
+      "id": "SPORT.FM.TV.2.gr",
+      "name": "SPORT FM TV 2",
+      "feed": "GR1"
+    },
+    {
+      "id": "SPORT.FM.TV.3.gr",
+      "name": "SPORT FM TV 3",
+      "feed": "GR1"
+    },
+    {
+      "id": "BBC.One.nl",
+      "name": "BBC One",
+      "feed": "NL1"
+    },
+    {
+      "id": "ESPN.2.nl",
+      "name": "ESPN 2",
+      "feed": "NL1"
+    },
+    {
+      "id": "ESPN.3.nl",
+      "name": "ESPN 3",
+      "feed": "NL1"
+    },
+    {
+      "id": "ESPN.4.nl",
+      "name": "ESPN 4",
+      "feed": "NL1"
+    },
+    {
+      "id": "ESPN.Premium.nl",
+      "name": "ESPN Premium",
+      "feed": "NL1"
+    },
+    {
+      "id": "ESPN.nl",
+      "name": "ESPN",
+      "feed": "NL1"
+    },
+    {
+      "id": "Eurosport.1.nl",
+      "name": "Eurosport 1",
+      "feed": "NL1"
+    },
+    {
+      "id": "Eurosport.2.nl",
+      "name": "Eurosport 2",
+      "feed": "NL1"
+    },
+    {
+      "id": "Sony.Max.nl",
+      "name": "Sony Max",
+      "feed": "NL1"
+    },
+    {
+      "id": "Viaplay.TV+.nl",
+      "name": "Viaplay TV+",
+      "feed": "NL1"
+    },
+    {
+      "id": "Viaplay.TV.nl",
+      "name": "Viaplay TV",
+      "feed": "NL1"
+    },
+    {
+      "id": "Viaplay.nl",
+      "name": "Viaplay",
+      "feed": "NL1"
+    },
+    {
+      "id": "Ziggo.Sport.1.nl",
+      "name": "Ziggo Sport 1",
+      "feed": "NL1"
+    },
+    {
+      "id": "Ziggo.Sport.2.nl",
+      "name": "Ziggo Sport 2",
+      "feed": "NL1"
+    },
+    {
+      "id": "Ziggo.Sport.3.nl",
+      "name": "Ziggo Sport 3",
+      "feed": "NL1"
+    },
+    {
+      "id": "Ziggo.Sport.4.nl",
+      "name": "Ziggo Sport 4",
+      "feed": "NL1"
+    },
+    {
+      "id": "Ziggo.Sport.5.nl",
+      "name": "Ziggo Sport 5",
+      "feed": "NL1"
+    },
+    {
+      "id": "Ziggo.Sport.6.nl",
+      "name": "Ziggo Sport 6",
+      "feed": "NL1"
+    },
+    {
+      "id": "Ziggo.Sport.Extra.nl",
+      "name": "Ziggo Sport Extra",
+      "feed": "NL1"
+    },
+    {
+      "id": "Ziggo.Sport.Totaal.nl",
+      "name": "Ziggo Sport Totaal",
+      "feed": "NL1"
+    },
+    {
+      "id": "Ziggo.TV.nl",
+      "name": "Ziggo TV",
+      "feed": "NL1"
+    },
+    {
+      "id": "beIN.SPORTS.MAX.8.fr",
+      "name": "beIN SPORTS MAX 8",
+      "feed": "FR1"
+    },
+    {
+      "id": "BEIN.MOVIES.fr",
+      "name": "BEIN MOVIES",
+      "feed": "FR1"
+    },
+    {
+      "id": "beIN.SPORTS.MAX.4.fr",
+      "name": "beIN SPORTS MAX 4",
+      "feed": "FR1"
+    },
+    {
+      "id": "beIN.SPORTS.3.fr",
+      "name": "beIN SPORTS 3",
+      "feed": "FR1"
+    },
+    {
+      "id": "NFL.fr",
+      "name": "NFL",
+      "feed": "FR1"
+    },
+    {
+      "id": "RMC.Sport.Live.4.fr",
+      "name": "RMC Sport Live 4",
+      "feed": "FR1"
+    },
+    {
+      "id": "beIN.SPORTS.MAX.10.fr",
+      "name": "beIN SPORTS MAX 10",
+      "feed": "FR1"
+    },
+    {
+      "id": "RMC.Sport.Live.3.fr",
+      "name": "RMC Sport Live 3",
+      "feed": "FR1"
+    },
+    {
+      "id": "Eurosport.2.fr",
+      "name": "Eurosport 2",
+      "feed": "FR1"
+    },
+    {
+      "id": "Eurosport.1..fr",
+      "name": "Eurosport 1",
+      "feed": "FR1"
+    },
+    {
+      "id": "beIN.SPORTS.MAX.9.fr",
+      "name": "beIN SPORTS MAX 9",
+      "feed": "FR1"
+    },
+    {
+      "id": "BBC1.fr",
+      "name": "BBC1",
+      "feed": "FR1"
+    },
+    {
+      "id": "Sport.en.France.fr",
+      "name": "Sport en France",
+      "feed": "FR1"
+    },
+    {
+      "id": "beIN.SPORTS.MAX.6.fr",
+      "name": "beIN SPORTS MAX 6",
+      "feed": "FR1"
+    },
+    {
+      "id": "Canal+.Sport.360.fr",
+      "name": "Canal+ Sport 360",
+      "feed": "FR1"
+    },
+    {
+      "id": "RMC.Sport.Access.fr",
+      "name": "RMC Sport Access",
+      "feed": "FR1"
+    },
+    {
+      "id": "RMC.Sport.1.fr",
+      "name": "RMC Sport 1",
+      "feed": "FR1"
+    },
+    {
+      "id": "DAZN.1.fr",
+      "name": "DAZN 1",
+      "feed": "FR1"
+    },
+    {
+      "id": "CANAL+SPORT.fr",
+      "name": "CANAL+SPORT",
+      "feed": "FR1"
+    },
+    {
+      "id": "beIN.SPORTS.MAX.5.fr",
+      "name": "beIN SPORTS MAX 5",
+      "feed": "FR1"
+    },
+    {
+      "id": "beIN.SPORTS.2.fr",
+      "name": "beIN SPORTS 2",
+      "feed": "FR1"
+    },
+    {
+      "id": "Canal+.Sport.fr",
+      "name": "Canal+ Sport",
+      "feed": "FR1"
+    },
+    {
+      "id": "Eurosport.1.fr",
+      "name": "Eurosport 1",
+      "feed": "FR1"
+    },
+    {
+      "id": "Eurosport.2..fr",
+      "name": "Eurosport 2",
+      "feed": "FR1"
+    },
+    {
+      "id": "beIN.SPORTS.1.fr",
+      "name": "beIN SPORTS 1",
+      "feed": "FR1"
+    },
+    {
+      "id": "Journal.du.Golf.TV.fr",
+      "name": "Journal du Golf TV",
+      "feed": "FR1"
+    },
+    {
+      "id": "beIN.SPORTS.MAX.7.fr",
+      "name": "beIN SPORTS MAX 7",
+      "feed": "FR1"
+    },
+    {
+      "id": "RMC.Sport.Live.2.fr",
+      "name": "RMC Sport Live 2",
+      "feed": "FR1"
+    }
+  ],
+  "clownTvSports": []
+}

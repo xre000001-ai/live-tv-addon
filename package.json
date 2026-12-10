@@ -1,0 +1,16 @@
+{
+  "name": "live-tv-addon",
+  "version": "1.0.0",
+  "description": "Standalone Stremio Live TV addon with full catalog, categories, and search",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --expose-gc --max-old-space-size=512 server.js",
+    "test": "node test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2"
+  }
+}

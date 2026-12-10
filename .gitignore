@@ -1,0 +1,9 @@
+playlist_cache.json
+jtv_playlist_cache.json
+sports_cache.json
+node_modules
+sports_schedule_cache.json
+epg_cache.json
+proxy_pool_cache.json
+.pool_daemon.pid
+proxy_pool_cache.json.tmp.*
