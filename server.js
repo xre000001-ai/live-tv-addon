@@ -1487,10 +1487,12 @@ function collectSxcceIndianJtvM3u(channels) {
 async function filterPlayableJtvM3u(raw) {
   const items = extractJtvItems(raw);
   if (!items.length) return raw;
+  const deadline = Date.now() + Number(process.env.LTV_JTV_PROBE_MS || 12000);
+  const probeCap = Math.min(items.length, Number(process.env.LTV_JTV_PROBE_CAP || 160));
   let idx = 0;
   const ok = [];
   await Promise.all(Array.from({ length: 40 }, async () => {
-    while (idx < items.length) {
+    while (idx < probeCap && Date.now() < deadline) {
       const it = items[idx++];
       if (/\.mpd(?:\?.*)?$/i.test(it.url)) {
         ok.push(it);
@@ -1499,7 +1501,7 @@ async function filterPlayableJtvM3u(raw) {
       const hdr = { 'user-agent': it.ua || UA };
       if (it.referer) hdr.referer = it.referer;
       try {
-        const r = await fetch(it.url, { headers: hdr, signal: AbortSignal.timeout(3500) });
+        const r = await fetch(it.url, { headers: hdr, signal: AbortSignal.timeout(2600) });
         if (proxyPool.isGeoHttpStatus(r.status)) {
           // Geo-blocked Indian/regional stream — keep in JioTV+ so Proxy card can play it!
           ok.push(it);
@@ -1511,7 +1513,7 @@ async function filterPlayableJtvM3u(raw) {
         if (txt.includes('#EXT-X-STREAM-INF')) {
           const sub = txt.split(/\r?\n/).find(l => l.trim() && !l.startsWith('#'));
           if (!sub) continue;
-          const sr = await fetch(new URL(sub.trim(), r.url || it.url).toString(), { headers: hdr, signal: AbortSignal.timeout(3500) });
+          const sr = await fetch(new URL(sub.trim(), r.url || it.url).toString(), { headers: hdr, signal: AbortSignal.timeout(2600) });
           if (proxyPool.isGeoHttpStatus(sr.status)) {
             ok.push(it);
             continue;
@@ -1524,9 +1526,15 @@ async function filterPlayableJtvM3u(raw) {
       } catch (_) {}
     }
   }));
-  if (ok.length < 50) return raw;
+  if (ok.length < 30) return raw;
   const out = ['#EXTM3U'];
   for (const it of ok) {
+    out.push(it.inf);
+    for (const x of it.extras) out.push(x);
+    out.push(it.rawUrl || it.url);
+  }
+  for (let k = probeCap; k < items.length; k++) {
+    const it = items[k];
     out.push(it.inf);
     for (const x of it.extras) out.push(x);
     out.push(it.rawUrl || it.url);
