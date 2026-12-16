@@ -11,7 +11,7 @@ const dashHls = require('./dash_hls');
 const sportsSources = require('./sports_sources');
 
 const PORT = Number(process.env.PORT || 7000);
-const VERSION = '1.4.0';
+const VERSION = '1.5.0';
 const PLAYLIST_URL = (process.env.LTV_PLAYLIST_URL || 'https://sxcce.dpdns.org/playlist.m3u').trim();
 const JTV_PLAYLIST_URL = (process.env.LTV_JTV_URL || '').trim();
 const JTV_NATIVE_URL = (process.env.LTV_JTV_NATIVE_URL || 'https://sxcce.dpdns.org/jtv.m3u').trim();
@@ -1922,68 +1922,115 @@ function resolveChannelById(rawId) {
   return null;
 }
 
-function manifestJson(origin) {
-  const sportsCatalogs = [
+function encodeAddonConfig(cfg) {
+  const clean = cfg && typeof cfg === 'object' ? cfg : {};
+  return Buffer.from(JSON.stringify(clean), 'utf8').toString('base64url');
+}
+
+function decodeAddonConfig(rawCfg) {
+  if (!rawCfg) return {};
+  try {
+    const obj = JSON.parse(Buffer.from(String(rawCfg), 'base64url').toString('utf8'));
+    return (obj && typeof obj === 'object') ? obj : {};
+  } catch (_) {
+    return {};
+  }
+}
+
+function isBlockedDeadJtvUrl(url) {
+  const s = String(url || '').toLowerCase();
+  return /alex4528\.site\/zee5\//i.test(s);
+}
+
+function renderConfigureHtml(origin, cfg = {}) {
+  const tvCats = [
+    { id: 'live-tv-all', name: 'ClownTV' },
+    { id: 'jiotv-plus', name: 'JioTV+' },
+  ];
+  const spCats = sportsSources.UNIFIED_SPORTS_CATALOGS || [];
+  const selected = Array.isArray(cfg.catalogs) && cfg.catalogs.length ? new Set(cfg.catalogs) : null;
+  const chk = (id) => (!selected || selected.has(id)) ? 'checked' : '';
+  const esc = (s) => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>ClownTV Configure</title></head><body>
+<h1>ClownTV v${VERSION}</h1>
+<h2>1. Live TV Catalogs</h2>
+${tvCats.map((c) => `<label><input type="checkbox" class="cat" value="${c.id}" ${chk(c.id)}> ${esc(c.name)}</label><br>`).join('\n')}
+<h2>2. Sports Catalogs</h2>
+${spCats.map((c) => `<label><input type="checkbox" class="cat" value="${c.id}" ${chk(c.id)}> ${esc(c.name)}</label><br>`).join('\n')}
+<script>const BASE=${JSON.stringify(origin || '')};</script></body></html>`;
+}
+
+function manifestJson(origin, opt = {}) {
+  const mode = String((opt && opt.mode) || '').toLowerCase();
+  const tvCatalogs = [
     {
       type: 'tv',
-      id: 'sports-all',
-      name: 'Sports Live & Highlights',
+      id: 'live-tv-all',
+      name: 'ClownTV',
       extra: [
-        { name: 'genre', isRequired: false, options: sportsSources.SPORTS_GENRES },
+        { name: 'genre', isRequired: false, options: CATEGORIES },
         { name: 'search', isRequired: false },
         { name: 'skip', isRequired: false },
       ],
     },
-    ...sportsSources.SPORTS_CATALOGS.map((c) => ({
+    {
       type: 'tv',
-      id: c.id,
-      name: c.name,
+      id: 'jiotv-plus',
+      name: 'JioTV+',
       extra: [
-        { name: 'genre', isRequired: false, options: sportsSources.SPORTS_GENRES },
+        { name: 'genre', isRequired: false, options: JTV_CATEGORIES },
         { name: 'search', isRequired: false },
         { name: 'skip', isRequired: false },
       ],
-    })),
+    },
   ];
+  const sportsCatalogs = (sportsSources.UNIFIED_SPORTS_CATALOGS || []).map((c) => ({
+    type: 'tv',
+    id: c.id,
+    name: c.name,
+    extra: [
+      { name: 'genre', isRequired: false, options: c.genres || sportsSources.SPORTS_GENRES },
+      { name: 'search', isRequired: false },
+      { name: 'skip', isRequired: false },
+    ],
+  }));
+
+  let id = 'community.xre.livetv';
+  let name = 'ClownTV';
+  let catalogs = [...tvCatalogs, ...sportsCatalogs];
+  let idPrefixes = ['ltv', 'jtv', 'spt'];
+  if (mode === 'sports') {
+    id = 'community.xre.livetv.sports';
+    name = 'ClownTV Sports';
+    catalogs = sportsCatalogs;
+    idPrefixes = ['spt'];
+  } else if (mode === 'livetv' || mode === 'tv') {
+    id = 'community.xre.livetv.tv';
+    name = 'ClownTV Live TV';
+    catalogs = tvCatalogs;
+    idPrefixes = ['ltv', 'jtv'];
+  }
+  if (Array.isArray(opt.catalogs) && opt.catalogs.length) {
+    const allow = new Set(opt.catalogs);
+    catalogs = catalogs.filter((c) => allow.has(c.id));
+  }
 
   return {
-    id: 'community.xre.livetv',
+    id,
     version: VERSION,
-    name: 'ClownTV',
-    description: 'ClownTV (28,000+ worldwide channels across 37 categories incl. 18+), JioTV+ (India/BD/PK OTT, ClearKey MPD, Geo-blocked + IN/Geo Proxy), and Live Sports & Highlights (LivXow, PlayFy, PlayZTV, SKTech, SportzX, Fancode, Free Sports, Willow)',
+    name,
+    description: 'ClownTV (28,000+ worldwide channels across 37 categories incl. 18+), JioTV+ (India/BD/PK OTT, ClearKey MPD, Geo-blocked + IN/Geo Proxy), and Unified Live Sports & Highlights',
     logo: (origin || '') + '/logo.png',
     types: ['tv'],
-    idPrefixes: ['ltv', 'jtv', 'spt'],
+    idPrefixes,
     resources: [
       'catalog',
-      { name: 'meta', types: ['tv'], idPrefixes: ['ltv', 'jtv', 'spt'] },
-      { name: 'stream', types: ['tv'], idPrefixes: ['ltv', 'jtv', 'spt'] },
+      { name: 'meta', types: ['tv'], idPrefixes },
+      { name: 'stream', types: ['tv'], idPrefixes },
     ],
-    catalogs: [
-      {
-        type: 'tv',
-        id: 'live-tv-all',
-        name: 'ClownTV',
-        extra: [
-          { name: 'genre', isRequired: false, options: CATEGORIES },
-          { name: 'search', isRequired: false },
-          { name: 'skip', isRequired: false },
-        ],
-      },
-      {
-        type: 'tv',
-        id: 'jiotv-plus',
-        name: 'JioTV+',
-        extra: [
-          { name: 'genre', isRequired: false, options: JTV_CATEGORIES },
-          { name: 'search', isRequired: false },
-          { name: 'skip', isRequired: false },
-        ],
-      },
-      ...sportsCatalogs,
-    ],
+    catalogs,
     behaviorHints: {
-      configurable: false,
+      configurable: true,
       configurationRequired: false,
     },
   };
@@ -2248,8 +2295,21 @@ const server = http.createServer(async (req, res) => {
 
     const origin = originOf(req);
 
-    if (p === '' || p === '/' || p === '/manifest.json') {
-      return sendJson(res, 200, manifestJson(origin));
+    if (p === '/configure' || /^\/cfg\/[^/]+\/configure$/.test(p)) {
+      const cfgM = /^\/cfg\/([^/]+)\/configure$/.exec(p);
+      res.writeHead(200, { 'content-type': 'text/html; charset=utf-8', 'access-control-allow-origin': '*' });
+      return res.end(renderConfigureHtml(origin, cfgM ? decodeAddonConfig(cfgM[1]) : {}));
+    }
+
+    if (p === '' || p === '/' || p === '/manifest.json' || /^\/cfg\/[^/]+\/manifest\.json$/.test(p)) {
+      const u = new URL(rawUrl, 'http://localhost');
+      const cfgM = /^\/cfg\/([^/]+)\/manifest\.json$/.exec(p);
+      let opt = { mode: u.searchParams.get('mode') || '' };
+      if (!opt.mode && cfgM) {
+        if (/^(?:sports|livetv|tv)$/i.test(cfgM[1])) opt.mode = cfgM[1].toLowerCase();
+        else opt = Object.assign(opt, decodeAddonConfig(cfgM[1]));
+      }
+      return sendJson(res, 200, manifestJson(origin, opt));
     }
 
     if (p.startsWith('/dash-hls/')) {
@@ -2658,10 +2718,8 @@ const server = http.createServer(async (req, res) => {
       const ex = parseExtra(m[2] || '');
       const u = new URL(rawUrl, 'http://localhost');
 
-      if (catId === 'sports-all' || sportsSources.CATALOG_BY_ID.has(catId)) {
+      if (catId === 'sports-all' || (sportsSources.UNIFIED_CATALOG_BY_ID && sportsSources.UNIFIED_CATALOG_BY_ID.has(catId)) || sportsSources.CATALOG_BY_ID.has(catId)) {
         const spState = await sportsSources.ensureSports();
-        const catDef = sportsSources.CATALOG_BY_ID.get(catId);
-        let pool = catDef ? (spState.bySource.get(catDef.sourceKey) || []) : spState.all;
         const genre = ex.genre || u.searchParams.get('genre') || '';
         const search = ex.search || u.searchParams.get('search') || '';
         const skip = Math.max(0, parseInt(ex.skip || u.searchParams.get('skip') || '0', 10) || 0);
@@ -2669,8 +2727,15 @@ const server = http.createServer(async (req, res) => {
         const sources = srcRaw ? srcRaw.split(',').map((s) => s.trim()).filter(Boolean) : [];
         const excRaw = (u.searchParams.get('exclude') || '').trim();
         const excludes = excRaw ? excRaw.split(',').map((s) => s.trim().toLowerCase()).filter(Boolean) : [];
-        pool = sportsSources.filterSportsPool(pool, { genre, search, sources, excludes });
-        if (!catDef) pool = sportsSources.mergeSportsCatalogPool(pool);
+        let pool;
+        if (sportsSources.UNIFIED_CATALOG_BY_ID && sportsSources.UNIFIED_CATALOG_BY_ID.has(catId) && typeof sportsSources.filterUnifiedSportsCatalog === 'function') {
+          pool = sportsSources.filterUnifiedSportsCatalog(catId, spState.all, { genre, search, sources, excludes });
+        } else {
+          const catDef = sportsSources.CATALOG_BY_ID.get(catId);
+          pool = catDef ? (spState.bySource.get(catDef.sourceKey) || []) : spState.all;
+          pool = sportsSources.filterSportsPool(pool, { genre, search, sources, excludes });
+          if (!catDef) pool = sportsSources.mergeSportsCatalogPool(pool);
+        }
         const page = pool.slice(skip, skip + PAGE_SIZE).map((ev) => sportsSources.toSportsMetaPreview(ev, origin));
         return sendJson(res, 200, { metas: page, total: pool.length, hasMore: skip + PAGE_SIZE < pool.length });
       }
@@ -2852,6 +2917,10 @@ module.exports = {
   searchChannels,
   resolveChannelById,
   manifestJson,
+  encodeAddonConfig,
+  decodeAddonConfig,
+  renderConfigureHtml,
+  isBlockedDeadJtvUrl,
   buildStreamCard,
   buildStreamCards,
   buildStreamCardsAsync,

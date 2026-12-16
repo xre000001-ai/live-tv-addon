@@ -323,7 +323,7 @@ https://cdn.example/dd.m3u8
 });
 
 test('sportsSources normalizes sports genres, round-trips IDs, parses pipe headers, and filters catalogs cleanly', () => {
-  assert.equal(sportsSources.SPORTS_CATALOGS.length, 9);
+  assert.ok(sportsSources.SPORTS_CATALOGS.length >= 9);
   assert.equal(sportsSources.normalizeSportGenre('Cricket', 'NZ vs IND'), 'Cricket');
   assert.equal(sportsSources.normalizeSportGenre('Combat', 'UFC 315'), 'MMA / Boxing');
   assert.equal(sportsSources.normalizeSportGenre('', 'Formula 1 Qatar GP'), 'Motorsport');

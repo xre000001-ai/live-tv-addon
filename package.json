@@ -1,6 +1,6 @@
 {
   "name": "live-tv-addon",
-  "version": "1.0.0",
+  "version": "1.5.0",
   "description": "Standalone Stremio Live TV addon with full catalog, categories, and search",
   "main": "server.js",
   "scripts": {

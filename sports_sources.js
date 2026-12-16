@@ -2047,15 +2047,15 @@ async function fetchRawStreamsForSportsId(rawId) {
 
   let res = null;
   if (sourceKey === 'lx-live' || sourceKey === 'lx-hl') {
-    res = await fetchDecryptedPath('livxow', ref, decryptLivXow, 4500);
+    res = await fetchDecryptedPath('livxow', ref, decryptLivXow, 7500);
   } else if (sourceKey === 'sk-live' || sourceKey === 'sk-hl') {
-    res = await fetchDecryptedPath('sktech', ref, decryptSKTech, 4500);
+    res = await fetchDecryptedPath('sktech', ref, decryptSKTech, 7500);
   } else if (sourceKey === 'pz-live' || sourceKey === 'pz-hl' || sourceKey === 'pz-sp') {
-    res = await fetchDecryptedPath('playztv', ref, decryptPlayZTV, 4500);
+    res = await fetchDecryptedPath('playztv', ref, decryptPlayZTV, 7500);
   } else if (sourceKey === 'pf-live' || sourceKey === 'pf-hl' || sourceKey === 'pf-sp') {
-    res = await fetchDecryptedPath('playfy', `channels/${ref}.json`, decryptPlayFy, 4500);
+    res = await fetchDecryptedPath('playfy', `channels/${ref}.json`, decryptPlayFy, 7500);
   } else if (sourceKey === 'sx-live' || sourceKey === 'sx-hl') {
-    res = await fetchDecryptedPath('sportzx', `channels/${ref}.json`, decryptSportzx, 4500);
+    res = await fetchDecryptedPath('sportzx', `channels/${ref}.json`, decryptSportzx, 7500);
   }
 
   if (!res || !res.text) return [];
