@@ -142,7 +142,7 @@ test('searchChannels ranks exact/token matches and manifestJson exposes ClownTV 
   assert.equal(hits[0].id, 'ltv:171469');
 
   const m = manifestJson('https://293c2a7d7dd6-livetv.baby-beamup.club');
-  assert.equal(m.version, '1.5.0');
+  assert.equal(m.version, '1.5.1');
   assert.equal(m.name, 'ClownTV');
   assert.equal(m.logo, 'https://293c2a7d7dd6-livetv.baby-beamup.club/logo.png');
   assert.deepEqual(m.types, ['tv']);
@@ -2292,3 +2292,32 @@ test('Sports probeHlsStatus detects TS H.264 resolution (avoiding Auto), rejects
 
 
 
+
+test('HTTP /sports-card.png route serves valid PNG and /_health exposes sports diagnostics', async () => {
+  const http = require('node:http');
+  const { handleHttpRequest } = require('./server');
+  const srv = http.createServer(handleHttpRequest);
+  await new Promise((r) => srv.listen(0, '127.0.0.1', r));
+  const { port } = srv.address();
+  try {
+    const r = await fetch(`http://127.0.0.1:${port}/sports-card.png?title=IPL&teamA=MI&teamB=CSK&isLive=true&isEnded=false`);
+    assert.equal(r.status, 200);
+    assert.equal(r.headers.get('content-type'), 'image/png');
+    const buf = Buffer.from(await r.arrayBuffer());
+    assert(buf.length > 5000);
+    assert.deepEqual(buf.slice(0, 4), Buffer.from([0x89, 0x50, 0x4e, 0x47]));
+
+    const hr = await fetch(`http://127.0.0.1:${port}/_health`);
+    assert.equal(hr.status, 200);
+    const hj = await hr.json();
+    assert.equal(hj.version, '1.5.1');
+    assert.equal(typeof hj.sportsCatalogs, 'number');
+  } finally {
+    await new Promise((r) => srv.close(r));
+  }
+});
+
+test.after(() => {
+  try { require('node:http').globalAgent.destroy(); } catch (_) {}
+  try { require('node:https').globalAgent.destroy(); } catch (_) {}
+});

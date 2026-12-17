@@ -584,7 +584,7 @@ async function fetchDecryptedPath(provName, relPath, decryptFn, timeoutMs = 8000
     }
   };
 
-  for (const base of bases) {
+  const attempts = bases.map(async (base) => {
     const url = /^https?:\/\//i.test(cleanRel) ? cleanRel : (base.replace(/\/+$/, '') + '/' + cleanRel);
     const dec = await tryUrl(url);
     if (dec) return { text: dec, base };
@@ -593,8 +593,13 @@ async function fetchDecryptedPath(provName, relPath, decryptFn, timeoutMs = 8000
       const decRetry = await tryUrl(`${url}${sep}_=${Date.now()}`, { 'Cache-Control': 'no-cache' });
       if (decRetry) return { text: decRetry, base };
     }
+    throw new Error('miss');
+  });
+  try {
+    return await Promise.any(attempts);
+  } catch (_) {
+    return null;
   }
-  return null;
 }
 
 // ─────────────────────────────────────────────────────────────────────────────

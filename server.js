@@ -9,9 +9,10 @@ const proxyPool = require('./proxy_pool');
 const segmentBuffer = require('./segment_buffer');
 const dashHls = require('./dash_hls');
 const sportsSources = require('./sports_sources');
+const cardRenderer = require('./card_renderer');
 
 const PORT = Number(process.env.PORT || 7000);
-const VERSION = '1.5.0';
+const VERSION = '1.5.1';
 const PLAYLIST_URL = (process.env.LTV_PLAYLIST_URL || 'https://sxcce.dpdns.org/playlist.m3u').trim();
 const JTV_PLAYLIST_URL = (process.env.LTV_JTV_URL || '').trim();
 const JTV_NATIVE_URL = (process.env.LTV_JTV_NATIVE_URL || 'https://sxcce.dpdns.org/jtv.m3u').trim();
@@ -559,8 +560,7 @@ async function resolveOneStreamItem(ch, item, opt = {}) {
       );
       const viaBits = [];
       if (useIn) viaBits.push('IN Proxy');
-      if (item.clearKey || item.licUrl) viaBits.push('ClearKey');
-      else viaBits.push('DASH');
+      viaBits.push('Buffered');
       if (mpdSt.preLive) viaBits.push('Pre-Live');
       const card = buildStreamCard(itemCh, Object.assign({}, opt, {
         probedQ,
@@ -715,104 +715,69 @@ async function resolveOneStreamItem(ch, item, opt = {}) {
     }
   }
 
+  const isSxcceLivePath = !!(item.url && /sxcce\.dpdns\.org\/live\//i.test(item.url));
+  const hB64Common = Buffer.from(JSON.stringify(hdrs), 'utf8').toString('base64url');
+
   if (!directDead && !directGeoBlocked) {
     const cards = buildStreamCards(itemCh, Object.assign({}, opt, {
       probedQ,
       viaTag: 'Direct' + srcSuffix,
-      showVia: !!srcSuffix || hasAlt,
+      showVia: !!(ch.isJtv || srcSuffix || hasAlt),
     }));
     for (const c of cards) {
       c._tier = directRateLimited ? 1 : 0;
+      c._isDirect = true;
       c._isProxy = !!(opt.jtvpx || JTV_IN_PROXY);
       out.push(c);
     }
   }
 
-  if (!directDead && !directGeoBlocked && ch.isJtv && origin && !opt.jtvpx && !JTV_IN_PROXY) {
-    const hB64 = Buffer.from(JSON.stringify(hdrs), 'utf8').toString('base64url');
-    if (isGeoHost && proxyPool.POOL.in.length > 0) {
-      const m = ch.id.match(/^jtv:(\d+)$/);
-      const tokenUrl = (m && !hasCustomHdrs && !isSxcceHost)
-        ? `${origin}/jtv-token/${m[1]}.m3u8`
-        : (isSxcceHost || hasCustomHdrs)
-          ? `${origin}/in-proxy/hls?${new URLSearchParams({ u: item.url, h: hB64 }).toString()}`
-          : `${origin}/jtv-token/sub?${new URLSearchParams({ u: item.url }).toString()}`;
-      const relayCard = buildStreamCard(itemCh, Object.assign({}, opt, {
+  if (!directDead && !directGeoBlocked && origin && !opt.jtvpx && !JTV_IN_PROXY) {
+    if (ch.isJtv) {
+      const mJ = ch.id.match(/^jtv:(\d+)$/);
+      const bufUrl = (mJ && !hasCustomHdrs && !isSxcceHost)
+        ? `${origin}/jtv-token/${mJ[1]}.m3u8`
+        : `${origin}/ltv-token/sub?${new URLSearchParams({ u: item.url, ...(hasCustomHdrs ? { h: hB64Common } : {}) }).toString()}`;
+      const bufCard = buildStreamCard(itemCh, Object.assign({}, opt, {
         probedQ,
-        overrideUrl: tokenUrl,
-        viaTag: 'IN Proxy' + srcSuffix,
+        overrideUrl: bufUrl,
+        viaTag: 'Buffered' + srcSuffix,
         showVia: true,
         omitProxyHeaders: true,
       }));
-      relayCard._tier = directRateLimited ? 0 : 1;
-      relayCard._isProxy = true;
-      out.push(relayCard);
-    } else if (proxyPool.POOL.global.length > 0) {
-      const glbSt = await proxyPool.resolveGeoHlsViaGlobalPool(item.url, hdrs, {
-        origin,
-        hB64,
-        timeoutMs: 3600,
-        waitIfEmpty: false,
-        prefetch: false,
-        skipSegProbe: true,
-        singleWave: true,
-      });
-      if (glbSt && glbSt.ok) {
-        const sp = new URLSearchParams({ u: item.url, h: hB64 });
-        if (glbSt.px) sp.set('px', glbSt.px);
-        const relayCard = buildStreamCard(itemCh, Object.assign({}, opt, {
-          probedQ: glbSt.q || probedQ,
-          overrideUrl: `${origin}/global-proxy/hls?${sp.toString()}`,
-          viaTag: 'Geo Proxy' + srcSuffix,
-          showVia: true,
-          omitProxyHeaders: true,
-        }));
-        relayCard._tier = directRateLimited ? 0 : 1;
-        relayCard._isProxy = true;
-        out.push(relayCard);
-      }
-    } else if (proxyPool.POOL.in.length > 0) {
-      const inSt = await proxyPool.resolveGeoHlsViaInPool(item.url, hdrs, {
-        origin,
-        hB64,
-        timeoutMs: 3600,
-        waitIfEmpty: false,
-        prefetch: false,
-        skipSegProbe: true,
-        singleWave: true,
-      });
-      if (inSt && inSt.ok) {
-        const sp = new URLSearchParams({ u: item.url, h: hB64 });
-        if (inSt.px) sp.set('px', inSt.px);
-        const relayCard = buildStreamCard(itemCh, Object.assign({}, opt, {
-          probedQ: inSt.q || probedQ,
-          overrideUrl: `${origin}/in-proxy/hls?${sp.toString()}`,
-          viaTag: 'IN Proxy' + srcSuffix,
-          showVia: true,
-          omitProxyHeaders: true,
-        }));
-        relayCard._tier = directRateLimited ? 0 : 1;
-        relayCard._isProxy = true;
-        out.push(relayCard);
-      }
-    }
-  }
+      bufCard._tier = 1;
+      bufCard._isProxy = true;
+      out.push(bufCard);
 
-  if (!directDead && !ch.isJtv && isSxcceHost && origin && (proxyPool.POOL.global.length > 0 || proxyPool.POOL.in.length > 0)) {
-    const m = ch.id.match(/^ltv:(\d+)$/);
-    const tokenUrl = m
-      ? `${origin}/ltv-token/${m[1]}.m3u8`
-      : `${origin}/ltv-token/sub?${new URLSearchParams({ u: item.url }).toString()}`;
-    const bufCard = buildStreamCard(itemCh, Object.assign({}, opt, {
-      probedQ,
-      overrideUrl: tokenUrl,
-      viaTag: 'Buffered' + srcSuffix,
-      showVia: true,
-      omitProxyHeaders: true,
-    }));
-    bufCard._tier = (directRateLimited || directGeoBlocked) ? 0 : 2;
-    bufCard._isProxy = true;
-    out.push(bufCard);
+      if (!isSxcceLivePath && proxyPool.POOL.in.length > 0) {
+        const inPxUrl = `${origin}/in-proxy/hls?${new URLSearchParams({ u: item.url, h: hB64Common }).toString()}`;
+        const inCard = buildStreamCard(itemCh, Object.assign({}, opt, {
+          probedQ,
+          overrideUrl: inPxUrl,
+          viaTag: 'IN Proxy \u00b7 Buffered' + srcSuffix,
+          showVia: true,
+          omitProxyHeaders: true,
+        }));
+        inCard._tier = 2;
+        inCard._isProxy = true;
+        out.push(inCard);
+      }
+    } else {
+      const mL = ch.id.match(/^ltv:(\d+)$/);
+      const tokenUrl = mL
+        ? `${origin}/ltv-token/${mL[1]}.m3u8`
+        : `${origin}/ltv-token/sub?${new URLSearchParams({ u: item.url, ...(hasCustomHdrs ? { h: hB64Common } : {}) }).toString()}`;
+      const bufCard = buildStreamCard(itemCh, Object.assign({}, opt, {
+        probedQ,
+        overrideUrl: tokenUrl,
+        viaTag: 'Buffered' + srcSuffix,
+        showVia: true,
+        omitProxyHeaders: true,
+      }));
+      bufCard._tier = (directRateLimited || directGeoBlocked) ? 0 : 2;
+      bufCard._isProxy = true;
+      out.push(bufCard);
+    }
   }
 
   return out;
@@ -845,14 +810,9 @@ async function buildStreamCardsAsync(ch, opt = {}) {
   const itemOpt = Object.assign({}, opt, { _stats: itemStats });
   const batches = await Promise.all(items.map((it) => withTimeout(resolveOneStreamItem(ch, it, itemOpt).catch(() => []), 9000)));
   let flat = [].concat(...batches).filter(Boolean);
-  // JioTV+: ClearKey doesn't play reliably across devices; drop ClearKey cards whenever an HLS/Proxy card exists,
-  // and keep proxy-backed cards only when proxy cards are available.
   if (ch.isJtv) {
     if (flat.some((c) => !c._isClearKey)) {
       flat = flat.filter((c) => !c._isClearKey);
-    }
-    if (flat.some((c) => c._isProxy)) {
-      flat = flat.filter((c) => c._isProxy);
     }
   }
   const qRank = (card) => {
@@ -862,10 +822,15 @@ async function buildStreamCardsAsync(ch, opt = {}) {
   flat.sort((a, b) => ((a._tier || 0) - (b._tier || 0)) || (qRank(b) - qRank(a)));
   const seen = new Set();
   const deduped = [];
+  let sawDirect = false;
   for (const c of flat) {
     if (seen.has(c.url)) continue;
+    if (ch.isJtv && c._isDirect) {
+      if (sawDirect) continue;
+      sawDirect = true;
+    }
     seen.add(c.url);
-    const { _tier, _isClearKey, _isProxy, ...clean } = c;
+    const { _tier, _isClearKey, _isProxy, _isDirect, ...clean } = c;
     deduped.push(clean);
   }
   if (!deduped.length && !itemStats.dead && !/\.mpd(?:\?|$)/i.test(ch.url)) {
@@ -1193,8 +1158,10 @@ function parsePipeStreamUrl(rawUrl) {
 }
 
 function isBlockedDeadJtvUrl(url) {
-  return /^https?:\/\/(?:line\.tivi-one\.net|204\.52\.191\.254)(?::\d+)?\//i.test(String(url || '')) ||
-    /playztv\.pages\.dev\/promo\//i.test(String(url || ''));
+  const s = String(url || '');
+  return /^https?:\/\/(?:line\.tivi-one\.net|204\.52\.191\.254)(?::\d+)?\//i.test(s) ||
+    /playztv\.pages\.dev\/promo\//i.test(s) ||
+    /alex4528\.site\/zee5\//i.test(s);
 }
 
 function parseJtvPlaylist(m3uText) {
@@ -1290,6 +1257,37 @@ function parseJtvPlaylist(m3uText) {
     channels.push(ch);
     byId.set(id, ch);
     byGenre.get(g).push(ch);
+  }
+
+  // Cross-merge Sony LIV Sports N onto matching Sony Sports Ten N / SONY TEN N HLS channels
+  const sonyTenByNum = new Map();
+  for (const c of channels) {
+    const m = c.name.match(/\bsony\s*(?:sports\s*)?ten\s*([1-5])(?:\b|hd|fhd)/i);
+    if (m && !/\.mpd(?:\?|$)/i.test(c.url)) {
+      const n = m[1];
+      if (!sonyTenByNum.has(n)) sonyTenByNum.set(n, []);
+      sonyTenByNum.get(n).push(c);
+    }
+  }
+  for (const c of channels) {
+    const m = c.name.match(/\bsony\s*liv\s*sports\s*([1-5])\b/i);
+    if (!m) continue;
+    const matches = sonyTenByNum.get(m[1]) || [];
+    for (const src of matches) {
+      if (src.url === c.url) continue;
+      if (!Array.isArray(c.altStreams)) c.altStreams = [];
+      if (!c.altStreams.some((a) => a.url === src.url)) {
+        c.altStreams.push({
+          url: src.url,
+          referer: src.referer || '',
+          ua: src.ua || '',
+          headers: src.headers || {},
+          clearKey: '',
+          licUrl: '',
+          sourceTag: '',
+        });
+      }
+    }
   }
 
   // Attach matching sxcce IN Willow Cricket stream onto Willow Sports / Willow TV so JioTV+ always has IN Proxy
@@ -1937,10 +1935,6 @@ function decodeAddonConfig(rawCfg) {
   }
 }
 
-function isBlockedDeadJtvUrl(url) {
-  const s = String(url || '').toLowerCase();
-  return /alex4528\.site\/zee5\//i.test(s);
-}
 
 function renderConfigureHtml(origin, cfg = {}) {
   const tvCats = [
@@ -2138,7 +2132,7 @@ function parseExtra(extraPath) {
   return ex;
 }
 
-const server = http.createServer(async (req, res) => {
+async function handleHttpRequest(req, res) {
   try {
     DIAG.req++;
     if (req.method === 'OPTIONS') {
@@ -2221,6 +2215,42 @@ const server = http.createServer(async (req, res) => {
         'cache-control': 'public, max-age=86400',
       });
       return res.end(req.method === 'HEAD' ? undefined : POSTER_PNG);
+    }
+
+    if (p === '/sports-card.png') {
+      const u = new URL(rawUrl, 'http://localhost');
+      const sp = u.searchParams;
+      const info = {
+        title: sp.get('title') || 'Live Sports',
+        teamA: sp.get('teamA') || '',
+        teamB: sp.get('teamB') || '',
+        teamAImg: sp.get('teamAImg') || '',
+        teamBImg: sp.get('teamBImg') || '',
+        eventLogo: sp.get('eventLogo') || '',
+        time: sp.get('time') || '',
+        sport: sp.get('sport') || '',
+        isLive: sp.get('isLive') === 'true',
+        isEnded: sp.get('isEnded') === 'true',
+        isChannel: sp.get('isChannel') === 'true',
+      };
+      try {
+        const png = await cardRenderer.renderSportsCardPng(info, u.search || JSON.stringify(info));
+        res.writeHead(200, {
+          'content-type': 'image/png',
+          'content-length': png.length,
+          'access-control-allow-origin': '*',
+          'cache-control': 'public, max-age=1800',
+        });
+        return res.end(req.method === 'HEAD' ? undefined : png);
+      } catch (_) {
+        res.writeHead(200, {
+          'content-type': 'image/png',
+          'content-length': POSTER_PNG.length,
+          'access-control-allow-origin': '*',
+          'cache-control': 'public, max-age=300',
+        });
+        return res.end(req.method === 'HEAD' ? undefined : POSTER_PNG);
+      }
     }
 
     if (p === '/logo-proxy') {
@@ -2871,7 +2901,9 @@ const server = http.createServer(async (req, res) => {
   } catch (e) {
     return sendJson(res, 500, { err: String((e && e.message) || e) });
   }
-});
+}
+
+const server = http.createServer(handleHttpRequest);
 
 if (require.main === module) {
   loadDiskCacheSync();
@@ -2943,4 +2975,5 @@ module.exports = {
   rewriteHlsForRelay,
   CATEGORIES,
   JTV_CATEGORIES,
+  handleHttpRequest,
 };
