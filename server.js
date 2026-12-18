@@ -227,6 +227,7 @@ async function handleHttpRequest(req, res) {
       const mu = process.memoryUsage();
       return sendJson(res, 200, {
         ok: 1,
+        status: '200 OK',
         name: 'eporner',
         version: VERSION,
         categories: ep.getCategories().length,
