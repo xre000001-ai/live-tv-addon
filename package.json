@@ -1,7 +1,7 @@
 {
   "name": "live-tv-addon",
-  "version": "1.5.1",
-  "description": "Standalone Stremio Live TV addon with full catalog, categories, and search",
+  "version": "2.0.0",
+  "description": "Standalone Stremio Eporner (18+) addon with full catalog, categories, search, pagination & HLS/MP4 streams",
   "main": "server.js",
   "scripts": {
     "start": "node --expose-gc --max-old-space-size=512 server.js",
