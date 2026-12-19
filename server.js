@@ -3,9 +3,10 @@
 const http = require('node:http');
 const { Readable } = require('node:stream');
 const ep = require('./eporner-source');
+const jp = require('./justporn-source');
 
 const PORT = Number(process.env.PORT || 7000);
-const VERSION = (() => { try { return require('./package.json').version || '2.0.0'; } catch { return '2.0.0'; } })();
+const VERSION = (() => { try { return require('./package.json').version || '2.1.0'; } catch { return '2.1.0'; } })();
 const DEFAULT_PUBLIC = (process.env.PUBLIC_URL || 'https://293c2a7d7dd6-livetv.baby-beamup.club').replace(/\/+$/, '');
 
 const DIAG = { req: 0, catalog: 0, meta: 0, stream: 0, relay: 0, relayFail: 0 };
@@ -54,19 +55,20 @@ function escapeHtml(s) {
 }
 
 function manifestJson(origin) {
-  const cats = ep.getCategories().map((c) => c.name);
+  const epCats = ep.getCategories().map((c) => c.name);
+  const jpCats = jp.getCategories().map((c) => c.name);
   return {
-    id: 'community.eporner.addon',
+    id: 'community.livetv.adult.addon',
     version: VERSION,
-    name: 'Eporner (18+)',
-    description: 'Eporner adult catalog, categories, search, pagination, rich metadata & 4K/1080p/720p HLS/MP4 streams.',
+    name: 'Eporner & JustPorn (18+)',
+    description: 'Eporner & JustPorn adult catalogs, categories, search, pagination, rich metadata & 4K/1080p/720p HLS/MP4 streams.',
     logo: origin ? `${origin}/logo.svg` : undefined,
     types: ['movie'],
-    idPrefixes: ['ep'],
+    idPrefixes: ['ep', 'jp'],
     resources: [
       'catalog',
-      { name: 'meta', types: ['movie'], idPrefixes: ['ep'] },
-      { name: 'stream', types: ['movie'], idPrefixes: ['ep'] },
+      { name: 'meta', types: ['movie'], idPrefixes: ['ep', 'jp'] },
+      { name: 'stream', types: ['movie'], idPrefixes: ['ep', 'jp'] },
     ],
     catalogs: [
       {
@@ -74,7 +76,17 @@ function manifestJson(origin) {
         id: 'eporner',
         name: 'Eporner (18+)',
         extra: [
-          { name: 'genre', isRequired: false, options: cats },
+          { name: 'genre', isRequired: false, options: epCats },
+          { name: 'search', isRequired: false },
+          { name: 'skip', isRequired: false },
+        ],
+      },
+      {
+        type: 'movie',
+        id: 'justporn',
+        name: 'JustPorn (18+)',
+        extra: [
+          { name: 'genre', isRequired: false, options: jpCats },
           { name: 'search', isRequired: false },
           { name: 'skip', isRequired: false },
         ],
@@ -96,7 +108,7 @@ function renderConfigureHtml(origin) {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Eporner (18+) — Stremio Addon</title>
+<title>Eporner &amp; JustPorn (18+) — Stremio Addon</title>
 <style>
   body { font-family: system-ui, -apple-system, sans-serif; background: #0b0f17; color: #e6edf3; margin: 0; padding: 32px 16px; }
   .wrap { max-width: 560px; margin: 0 auto; background: #131a26; border: 1px solid #243045; border-radius: 16px; padding: 28px; box-shadow: 0 18px 50px rgba(0,0,0,.45); }
@@ -111,13 +123,13 @@ function renderConfigureHtml(origin) {
 </head>
 <body>
 <div class="wrap">
-  <h1>Eporner (18+) <small style="font-size:13px;color:#f472b6">v${escapeHtml(VERSION)}</small></h1>
-  <div class="sub">Full Eporner catalog, ${ep.getCategories().length}+ categories, live search, pagination, rich metadata &amp; 4K/1080p/720p HLS + MP4 playback.</div>
+  <h1>Eporner &amp; JustPorn (18+) <small style="font-size:13px;color:#f472b6">v${escapeHtml(VERSION)}</small></h1>
+  <div class="sub">Eporner (${ep.getCategories().length}+ categories) &amp; JustPorn (${jp.getCategories().length}+ categories), live search, pagination, rich metadata &amp; 4K/1080p/720p HLS + MP4 playback.</div>
   <div>
-    <span class="pill">4K UHD &amp; 1080p</span>
-    <span class="pill">HLS + Byte-Range MP4</span>
-    <span class="pill">Search &amp; Categories</span>
-    <span class="pill">Pagination</span>
+    <span class="pill">Eporner 4K &amp; HLS</span>
+    <span class="pill">JustPorn 4K &amp; MP4</span>
+    <span class="pill">Byte-Range Relay</span>
+    <span class="pill">Search &amp; Pagination</span>
   </div>
   <div class="actions">
     <a class="btn primary" href="${escapeHtml(stremioUrl)}">Install in Stremio</a>
@@ -129,7 +141,49 @@ function renderConfigureHtml(origin) {
 </html>`;
 }
 
-const LOGO_SVG = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"><rect width="128" height="128" rx="24" fill="#111827"/><rect x="8" y="8" width="112" height="112" rx="18" fill="#1f2937" stroke="#f43f5e" stroke-width="4"/><text x="64" y="76" font-family="system-ui,sans-serif" font-weight="900" font-size="48" text-anchor="middle" fill="#f43f5e">EP</text></svg>`;
+const LOGO_SVG = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"><rect width="128" height="128" rx="24" fill="#111827"/><rect x="8" y="8" width="112" height="112" rx="18" fill="#1f2937" stroke="#f43f5e" stroke-width="4"/><text x="64" y="76" font-family="system-ui,sans-serif" font-weight="900" font-size="44" text-anchor="middle" fill="#f43f5e">18+</text></svg>`;
+
+async function pipeMediaResponse(req, res, targetUrl, hdrs, defaultCt = 'video/mp4') {
+  const ac = new AbortController();
+  const hdrTimer = setTimeout(() => { try { ac.abort(); } catch {} }, 15000);
+  res.once('close', () => { clearTimeout(hdrTimer); try { ac.abort(); } catch {} });
+  try {
+    if (req.headers.range) hdrs.Range = req.headers.range;
+    const up = await fetch(targetUrl, {
+      method: req.method === 'HEAD' ? 'HEAD' : 'GET',
+      headers: hdrs,
+      redirect: 'follow',
+      signal: ac.signal,
+    });
+    clearTimeout(hdrTimer);
+    const ct = up.headers.get('content-type') || defaultCt;
+    if (/text\/html|image\/gif/i.test(ct)) {
+      try { if (up.body) await up.body.cancel(); } catch {}
+      DIAG.relayFail++;
+      res.writeHead(502, { 'content-type': 'text/plain', 'access-control-allow-origin': '*' });
+      res.end('invalid upstream media');
+      return false;
+    }
+    const outH = {
+      'content-type': ct,
+      'access-control-allow-origin': '*',
+      'accept-ranges': up.headers.get('accept-ranges') || 'bytes',
+      'cache-control': 'no-store',
+    };
+    if (up.headers.get('content-range')) outH['content-range'] = up.headers.get('content-range');
+    if (up.headers.get('content-length')) outH['content-length'] = up.headers.get('content-length');
+    res.writeHead(up.status, outH);
+    if (req.method === 'HEAD' || !up.body) { res.end(); return true; }
+    const st = Readable.fromWeb(up.body);
+    res.once('close', () => { try { st.destroy(); } catch {} });
+    st.on('error', () => { if (!res.writableEnded) res.end(); });
+    st.pipe(res);
+    return true;
+  } catch (e) {
+    clearTimeout(hdrTimer);
+    throw e;
+  }
+}
 
 async function handleEpPlay(req, res, urlObj) {
   DIAG.relay++;
@@ -177,31 +231,39 @@ async function handleEpPlay(req, res, urlObj) {
   }
 
   try {
-    if (req.headers.range) hdrs.Range = req.headers.range;
-    const up = await fetch(data.u, {
-      method: req.method === 'HEAD' ? 'HEAD' : 'GET',
-      headers: hdrs,
-      redirect: 'follow',
-      signal: AbortSignal.timeout(15000),
-    });
-    const outH = {
-      'content-type': up.headers.get('content-type') || (data.k === 'mp4' ? 'video/mp4' : 'video/mp2t'),
-      'access-control-allow-origin': '*',
-      'accept-ranges': up.headers.get('accept-ranges') || 'bytes',
-      'cache-control': 'no-store',
-    };
-    if (up.headers.get('content-range')) outH['content-range'] = up.headers.get('content-range');
-    if (up.headers.get('content-length')) outH['content-length'] = up.headers.get('content-length');
-    res.writeHead(up.status, outH);
-    if (req.method === 'HEAD' || !up.body) return res.end();
-    const st = Readable.fromWeb(up.body);
-    res.once('close', () => { try { st.destroy(); } catch {} });
-    st.on('error', () => { if (!res.writableEnded) res.end(); });
-    return st.pipe(res);
+    return await pipeMediaResponse(req, res, data.u, hdrs, data.k === 'mp4' ? 'video/mp4' : 'video/mp2t');
   } catch (e) {
     DIAG.relayFail++;
     if (!res.headersSent) res.writeHead(502, { 'content-type': 'text/plain', 'access-control-allow-origin': '*' });
     return res.end(e.message || 'ep media err');
+  }
+}
+
+async function handleJpPlay(req, res, urlObj) {
+  DIAG.relay++;
+  const tok = urlObj.searchParams.get('t');
+  const data = jp.verifyJpToken(tok);
+  if (!data || !data.u) {
+    DIAG.relayFail++;
+    res.writeHead(400, { 'content-type': 'text/plain', 'access-control-allow-origin': '*' });
+    return res.end('invalid token');
+  }
+  const hdrs = {
+    'User-Agent': jp.UA,
+    Referer: data.r || `${jp.BASE_URL}/`,
+  };
+  try {
+    return await pipeMediaResponse(req, res, data.u, { ...hdrs }, 'video/mp4');
+  } catch (e) {
+    if (data.raw && data.raw !== data.u && !res.headersSent) {
+      try {
+        const freshUrl = await jp.resolveStorageRedirect(data.raw, data.r || `${jp.BASE_URL}/`, data.ck || '', 4500);
+        if (freshUrl) return await pipeMediaResponse(req, res, freshUrl, { ...hdrs }, 'video/mp4');
+      } catch {}
+    }
+    DIAG.relayFail++;
+    if (!res.headersSent) res.writeHead(502, { 'content-type': 'text/plain', 'access-control-allow-origin': '*' });
+    return res.end(e.message || 'jp media err');
   }
 }
 
@@ -228,9 +290,10 @@ async function handleHttpRequest(req, res) {
       return sendJson(res, 200, {
         ok: 1,
         status: '200 OK',
-        name: 'eporner',
+        name: 'livetv-adult',
         version: VERSION,
-        categories: ep.getCategories().length,
+        epCategories: ep.getCategories().length,
+        jpCategories: jp.getCategories().length,
         uptimeSec: Math.round(process.uptime()),
         rssMB: Math.round(mu.rss / 1e6),
         diag: DIAG,
@@ -249,7 +312,10 @@ async function handleHttpRequest(req, res) {
     }
 
     if (rawPath === '/manifest.json') {
-      await ep.discoverCategories(false).catch(() => {});
+      await Promise.all([
+        ep.discoverCategories(false).catch(() => {}),
+        jp.discoverCategories(false).catch(() => {}),
+      ]);
       return sendJson(res, 200, manifestJson(origin));
     }
 
@@ -257,35 +323,42 @@ async function handleHttpRequest(req, res) {
       return handleEpPlay(req, res, urlObj);
     }
 
+    if (rawPath === '/jp-play' || /^\/jp-play\/[^/]+\.mp4$/i.test(rawPath)) {
+      return handleJpPlay(req, res, urlObj);
+    }
+
     const tmoParam = parseInt(urlObj.searchParams.get('tmo') || '0', 10);
     const tmoMs = Number.isFinite(tmoParam) && tmoParam >= 2000 ? Math.min(15000, tmoParam) : 10400;
 
-    let m = /^\/catalog\/movie\/eporner(?:\/(.*))?\.json$/.exec(decodedPath);
+    let m = /^\/catalog\/movie\/(eporner|justporn)(?:\/(.*))?\.json$/.exec(decodedPath);
     if (m) {
       DIAG.catalog++;
       const ex = {};
-      if (m[1]) {
-        m[1].split('&').forEach((kv) => {
+      if (m[2]) {
+        m[2].split('&').forEach((kv) => {
           const idx = kv.indexOf('=');
           if (idx > 0) ex[kv.slice(0, idx)] = decodeURIComponent(kv.slice(idx + 1));
         });
       }
       for (const [qk, qv] of urlObj.searchParams) if (!ex[qk]) ex[qk] = qv;
-      const metas = await ep.getCatalog(ex.genre || '', ex.search || '', Number(ex.skip || 0) || 0, tmoMs).catch(() => []);
+      const src = m[1] === 'justporn' ? jp : ep;
+      const metas = await src.getCatalog(ex.genre || '', ex.search || '', Number(ex.skip || 0) || 0, tmoMs).catch(() => []);
       return sendJson(res, 200, { metas });
     }
 
-    m = /^\/meta\/movie\/ep:([A-Za-z0-9_-]+)\.json$/i.exec(decodedPath);
+    m = /^\/meta\/movie\/(ep|jp):([A-Za-z0-9_-]+)\.json$/i.exec(decodedPath);
     if (m) {
       DIAG.meta++;
-      const meta = await ep.getMeta(m[1], tmoMs).catch(() => null);
+      const src = m[1].toLowerCase() === 'jp' ? jp : ep;
+      const meta = await src.getMeta(m[2], tmoMs).catch(() => null);
       return sendJson(res, 200, { meta });
     }
 
-    m = /^\/stream\/movie\/ep:([A-Za-z0-9_-]+)\.json$/i.exec(decodedPath);
+    m = /^\/stream\/movie\/(ep|jp):([A-Za-z0-9_-]+)\.json$/i.exec(decodedPath);
     if (m) {
       DIAG.stream++;
-      const streams = await ep.getStreams(m[1], origin, tmoMs).catch(() => []);
+      const src = m[1].toLowerCase() === 'jp' ? jp : ep;
+      const streams = await src.getStreams(m[2], origin, tmoMs).catch(() => []);
       return sendJson(res, 200, { streams });
     }
 
@@ -303,15 +376,22 @@ if (require.main === module) {
   server.keepAliveTimeout = 61000;
   server.headersTimeout = 65000;
   server.listen(PORT, '0.0.0.0', () => {
-    console.log(`Eporner addon v${VERSION} listening on 0.0.0.0:${PORT}`);
-    setTimeout(() => { ep.discoverCategories(true).catch(() => {}); }, 250).unref();
-    setInterval(() => { ep.discoverCategories(true).catch(() => {}); }, 60 * 60 * 1000).unref();
+    console.log(`LiveTV Adult addon v${VERSION} listening on 0.0.0.0:${PORT}`);
+    setTimeout(() => {
+      ep.discoverCategories(true).catch(() => {});
+      jp.discoverCategories(true).catch(() => {});
+    }, 250).unref();
+    setInterval(() => {
+      ep.discoverCategories(true).catch(() => {});
+      jp.discoverCategories(true).catch(() => {});
+    }, 60 * 60 * 1000).unref();
   });
 }
 
 module.exports = {
   server,
   ep,
+  jp,
   manifestJson,
   renderConfigureHtml,
   getPublicBaseUrl,

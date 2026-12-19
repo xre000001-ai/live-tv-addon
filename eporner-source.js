@@ -25,7 +25,7 @@ const SORT_CATEGORIES = [
   { name: 'Most Popular', kind: 'api', order: 'most-popular', query: 'all' },
   { name: 'Top Rated', kind: 'api', order: 'top-rated', query: 'all' },
   { name: 'Longest', kind: 'api', order: 'longest', query: 'all' },
-  { name: '4K UHD', kind: 'cat', path: '/4k-porn/' },
+  { name: '4K UHD', kind: 'cat', path: '/cat/4k-porn/' },
 ];
 
 const BASE_CATS = [
