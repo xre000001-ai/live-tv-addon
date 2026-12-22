@@ -457,30 +457,42 @@ function parseQualityNum(label, sizeStr, srcUrl) {
 }
 
 async function resolveStorageRedirect(getFileUrl, referer, cookies, timeoutMs = 4500) {
-  try {
-    const res = await fetch(getFileUrl, {
-      method: 'GET',
-      headers: {
-        'User-Agent': UA,
-        Referer: referer,
-        ...(cookies ? { Cookie: cookies } : {}),
-        Range: 'bytes=0-1',
-      },
-      redirect: 'manual',
-      signal: AbortSignal.timeout(Math.max(1500, timeoutMs)),
-    });
-    const loc = res.headers.get('location') || '';
-    try { if (res.body) await res.body.cancel(); } catch {}
-    if (res.status >= 300 && res.status < 400 && loc) {
-      const abs = absUrl(loc, getFileUrl);
-      if (/ip-limit\.mp4/i.test(abs)) return '';
-      return abs;
+  let cur = getFileUrl;
+  for (let hop = 0; hop < 3; hop++) {
+    try {
+      const res = await fetch(cur, {
+        method: 'GET',
+        headers: {
+          'User-Agent': UA,
+          Referer: referer,
+          ...(cookies ? { Cookie: cookies } : {}),
+          Range: 'bytes=0-1',
+        },
+        redirect: 'manual',
+        signal: AbortSignal.timeout(Math.max(1500, timeoutMs)),
+      });
+      const loc = res.headers.get('location') || '';
+      const ct = String(res.headers.get('content-type') || '').toLowerCase();
+      const cr = String(res.headers.get('content-range') || '');
+      const cl = Number(res.headers.get('content-length') || 0);
+      try { if (res.body) await res.body.cancel(); } catch {}
+      if (res.status >= 300 && res.status < 400 && loc) {
+        const abs = absUrl(loc, cur);
+        if (!abs || /ip-limit\.mp4/i.test(abs)) return '';
+        cur = abs;
+        continue;
+      }
+      const totalBytes = Number((/\/(\d+)\s*$/.exec(cr) || [])[1] || 0) || (res.status === 200 ? cl : 0);
+      if (/ip-limit\.mp4/i.test(res.url || cur)) return '';
+      if (totalBytes === 46010 || (totalBytes > 0 && totalBytes < 150000)) return '';
+      if ((res.status === 200 || res.status === 206) && /video\/|octet-stream/i.test(ct)) {
+        return cur;
+      }
+      return '';
+    } catch {
+      return '';
     }
-    const ct = String(res.headers.get('content-type') || '').toLowerCase();
-    if ((res.status === 200 || res.status === 206) && /video\/|octet-stream/i.test(ct)) {
-      return getFileUrl;
-    }
-  } catch {}
+  }
   return '';
 }
 
@@ -556,7 +568,7 @@ async function getStreams(rawId, publicBaseUrl = '', timeoutMs = 10400) {
       if (hasHi && item.q > 0 && item.q < 480) continue;
       const qLabel = item.q >= 240 ? String(item.q) : 'Auto';
       const playUrl = base
-        ? `${base}/jp-play/video.mp4?t=${encodeURIComponent(signJpToken({ u: item.direct, raw: item.url, r: pageUrl, ck: cookies }))}`
+        ? `${base}/jp-play?t=${encodeURIComponent(signJpToken({ u: item.direct, raw: item.url, r: pageUrl, ck: cookies }))}`
         : item.direct;
       const qTag = item.q >= 2160 ? '4K UHD' : (item.text || `${qLabel}p`);
       const title = `\u29c9 ${titleName}${yr}\n \u2318 JustPorn \u2317 MP4 \u2022 ${qTag}`;

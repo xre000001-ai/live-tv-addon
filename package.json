@@ -1,6 +1,6 @@
 {
   "name": "live-tv-addon",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "description": "Standalone Stremio Eporner & JustPorn (18+) addon with full catalogs, categories, search, pagination & 4K/1080p/720p HLS/MP4 streams",
   "main": "server.js",
   "scripts": {

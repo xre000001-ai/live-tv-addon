@@ -157,7 +157,10 @@ async function pipeMediaResponse(req, res, targetUrl, hdrs, defaultCt = 'video/m
     });
     clearTimeout(hdrTimer);
     const ct = up.headers.get('content-type') || defaultCt;
-    if (/text\/html|image\/gif/i.test(ct)) {
+    const cr = String(up.headers.get('content-range') || '');
+    const cl = Number(up.headers.get('content-length') || 0);
+    const totalBytes = Number((/\/(\d+)\s*$/.exec(cr) || [])[1] || 0) || (up.status === 200 ? cl : 0);
+    if (/text\/html|image\/gif/i.test(ct) || /ip-limit\.mp4/i.test(up.url || '') || totalBytes === 46010) {
       try { if (up.body) await up.body.cancel(); } catch {}
       DIAG.relayFail++;
       res.writeHead(502, { 'content-type': 'text/plain', 'access-control-allow-origin': '*' });

@@ -565,7 +565,7 @@ async function getStreams(rawId, publicBaseUrl = '', timeoutMs = 10400) {
       if (hasHi && item.q > 0 && item.q < 480) continue;
       const qLabel = item.q >= 240 ? String(item.q) : 'Auto';
       const playUrl = base
-        ? `${base}/ep-play/video.mp4?t=${encodeURIComponent(signEpToken({ u: item.src, k: 'mp4', r: `${BASE_URL}/` }))}`
+        ? `${base}/ep-play?t=${encodeURIComponent(signEpToken({ u: item.src, k: 'mp4', r: `${BASE_URL}/` }))}`
         : item.src;
       const title = `\u29c9 ${titleName}${yr}\n \u2318 Eporner \u2317 MP4 \u2022 ${item.lbl || `${qLabel}p`}`;
       streams.push({

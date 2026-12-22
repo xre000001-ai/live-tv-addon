@@ -55,11 +55,17 @@ async function main() {
 
     const epStrm = await reqJson(base, `/stream/movie/${encodeURIComponent(epFirst.id)}.json`);
     assert.ok(epStrm.body.streams.length >= 2);
-    assert.ok(epStrm.body.streams.some((s) => s.url.includes('/ep-play/')));
-    console.log('[PASS] Eporner E2E:', epFirst.id, 'streams=', epStrm.body.streams.length);
+    assert.ok(epStrm.body.streams.some((s) => s.url.includes('/ep-play?t=') || s.url.includes('/ep-play/')));
+    const epMp4 = epStrm.body.streams.find((s) => s.url.includes('/ep-play?t='));
+    if (epMp4) {
+      const epRange = await fetch(epMp4.url, { headers: { Range: 'bytes=102400-103423' } });
+      assert.equal(epRange.status, 206);
+      assert.match(epRange.headers.get('content-range') || '', /^bytes 102400-103423\/\d+/i);
+    }
+    console.log('[PASS] Eporner E2E + seek:', epFirst.id, 'streams=', epStrm.body.streams.length);
     passed++;
 
-    // 4. JustPorn catalog, 4K category, search, pagination, meta, stream, AND live /jp-play/ 206 MP4 Range playback
+    // 4. JustPorn catalog, 4K category, search, pagination, meta, stream, AND live /jp-play 206 MP4 Range playback
     const jpLatest = await reqJson(base, '/catalog/movie/justporn.json');
     assert.ok(jpLatest.body.metas.length >= 20, `expected >=20 jp latest, got ${jpLatest.body.metas.length}`);
     const jpFirst = jpLatest.body.metas[0];
@@ -82,20 +88,23 @@ async function main() {
 
     const jpStrm = await reqJson(base, `/stream/movie/${encodeURIComponent(jp4kId)}.json`);
     assert.ok(jpStrm.body.streams.length >= 2, `expected >=2 jp streams, got ${jpStrm.body.streams.length}`);
-    assert.ok(jpStrm.body.streams.some((s) => s.url.includes('/jp-play/video.mp4')));
+    assert.ok(jpStrm.body.streams.some((s) => s.url.includes('/jp-play?t=')));
+    assert.ok(!jpStrm.body.streams.some((s) => s.url.includes('.mp4?t=')));
 
-    const playRes = await fetch(jpStrm.body.streams[0].url, { headers: { Range: 'bytes=0-1023' } });
+    const playRes = await fetch(jpStrm.body.streams[0].url, { headers: { Range: 'bytes=500000-501023' } });
     assert.equal(playRes.status, 206, `expected 206 Range on /jp-play, got ${playRes.status}`);
     assert.match(playRes.headers.get('content-type') || '', /^video\/mp4/i);
-    assert.match(playRes.headers.get('content-range') || '', /^bytes 0-1023\/\d+/i);
+    assert.match(playRes.headers.get('content-range') || '', /^bytes 500000-501023\/\d+/i);
+    const crTotal = Number((/\/(\d+)$/.exec(playRes.headers.get('content-range') || '') || [])[1] || 0);
+    assert.ok(crTotal > 150000 && crTotal !== 46010, `unexpected ip-limit total size ${crTotal}`);
     const buf = Buffer.from(await playRes.arrayBuffer());
     assert.equal(buf.length, 1024);
     console.log('[PASS] JustPorn E2E + 206 Range:', jp4kId, 'streams=', jpStrm.body.streams.length, 'top=', jpStrm.body.streams[0].name, 'cr=', playRes.headers.get('content-range'));
     passed++;
 
     // 5. Token tampering rejected
-    const badEp = await fetch(`${base}/ep-play/video.mp4?t=bad.token`);
-    const badJp = await fetch(`${base}/jp-play/video.mp4?t=bad.token`);
+    const badEp = await fetch(`${base}/ep-play?t=bad.token`);
+    const badJp = await fetch(`${base}/jp-play?t=bad.token`);
     assert.equal(badEp.status, 400);
     assert.equal(badJp.status, 400);
     assert.equal(ep.verifyEpToken('bad.token'), null);
