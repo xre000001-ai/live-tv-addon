@@ -564,15 +564,12 @@ async function getStreams(rawId, publicBaseUrl = '', timeoutMs = 10400) {
     for (const item of mp4Entries) {
       if (hasHi && item.q > 0 && item.q < 480) continue;
       const qLabel = item.q >= 240 ? String(item.q) : 'Auto';
-      const playUrl = base
-        ? `${base}/ep-play?t=${encodeURIComponent(signEpToken({ u: item.src, k: 'mp4', r: `${BASE_URL}/` }))}`
-        : item.src;
       const title = `\u29c9 ${titleName}${yr}\n \u2318 Eporner \u2317 MP4 \u2022 ${item.lbl || `${qLabel}p`}`;
       streams.push({
         name: `\u25a5 ${qLabel} \u25a5`,
         title,
         description: title,
-        url: playUrl,
+        url: item.src,
         _src: 'Eporner',
         _srv: 'MP4',
         _q: item.q >= 240 ? String(item.q) : '',
@@ -592,15 +589,12 @@ async function getStreams(rawId, publicBaseUrl = '', timeoutMs = 10400) {
     const bestMp4Q = mp4Entries.length ? mp4Entries[0].q : 0;
     for (const h of hlsEntries) {
       const qLabel = bestMp4Q >= 360 ? String(bestMp4Q) : 'Auto';
-      const playUrl = base
-        ? `${base}/ep-play/master.m3u8?t=${encodeURIComponent(signEpToken({ u: h.src, k: 'pl', r: `${BASE_URL}/` }))}`
-        : h.src;
       const title = `\u29c9 ${titleName}${yr}\n \u2318 Eporner \u2317 HLS \u2022 Adaptive`;
       streams.push({
         name: `\u25a5 ${qLabel} \u25a5`,
         title,
         description: title,
-        url: playUrl,
+        url: h.src,
         _src: 'Eporner',
         _srv: 'HLS',
         _q: bestMp4Q >= 360 ? String(bestMp4Q) : '',

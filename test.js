@@ -55,12 +55,13 @@ async function main() {
 
     const epStrm = await reqJson(base, `/stream/movie/${encodeURIComponent(epFirst.id)}.json`);
     assert.ok(epStrm.body.streams.length >= 2);
-    assert.ok(epStrm.body.streams.some((s) => s.url.includes('/ep-play?t=') || s.url.includes('/ep-play/')));
-    const epMp4 = epStrm.body.streams.find((s) => s.url.includes('/ep-play?t='));
+    assert.ok(epStrm.body.streams.some((s) => /^https:\/\/.+\.eporner\.com\//i.test(s.url)));
+    const epMp4 = epStrm.body.streams.find((s) => s._srv === 'MP4' && /^https:\/\//i.test(s.url));
     if (epMp4) {
       const epRange = await fetch(epMp4.url, { headers: { Range: 'bytes=102400-103423' } });
       assert.equal(epRange.status, 206);
       assert.match(epRange.headers.get('content-range') || '', /^bytes 102400-103423\/\d+/i);
+      await epRange.body?.cancel();
     }
     console.log('[PASS] Eporner E2E + seek:', epFirst.id, 'streams=', epStrm.body.streams.length);
     passed++;
