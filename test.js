@@ -89,10 +89,31 @@ async function main() {
 
     const jpStrm = await reqJson(base, `/stream/movie/${encodeURIComponent(jp4kId)}.json`);
     assert.ok(jpStrm.body.streams.length >= 2, `expected >=2 jp streams, got ${jpStrm.body.streams.length}`);
+    assert.ok(jpStrm.body.streams[0].url.includes('/jp-hls/master.m3u8?t='), 'top stream must be seekable HLS');
     assert.ok(jpStrm.body.streams.some((s) => s.url.includes('/jp-play?t=')));
-    assert.ok(!jpStrm.body.streams.some((s) => s.url.includes('.mp4?t=')));
 
-    const playRes = await fetch(jpStrm.body.streams[0].url, { headers: { Range: 'bytes=500000-501023' } });
+    // Verify HLS master.m3u8, init.mp4, seg_0.m4s, and mid-video seek seg_20.m4s (all 200 OK, no Range header needed)
+    const m3u8Res = await fetch(jpStrm.body.streams[0].url);
+    assert.equal(m3u8Res.status, 200);
+    const m3u8Txt = await m3u8Res.text();
+    assert.ok(m3u8Txt.includes('#EXTM3U') && m3u8Txt.includes('#EXT-X-MAP:URI=') && m3u8Txt.includes('#EXT-X-ENDLIST'));
+    const initUrl = /#EXT-X-MAP:URI="([^"]+)"/.exec(m3u8Txt)[1];
+    const segUrls = m3u8Txt.split('\n').filter((l) => l.includes('/seg_'));
+    assert.ok(segUrls.length >= 10);
+    const initRes = await fetch(initUrl);
+    assert.equal(initRes.status, 200);
+    const initBuf = Buffer.from(await initRes.arrayBuffer());
+    assert.equal(initBuf.slice(4, 8).toString('latin1'), 'ftyp');
+    const midIdx = Math.min(segUrls.length - 1, 20);
+    const midRes = await fetch(segUrls[midIdx]);
+    assert.equal(midRes.status, 200);
+    const midBuf = Buffer.from(await midRes.arrayBuffer());
+    assert.equal(midBuf.slice(4, 8).toString('latin1'), 'moof');
+    const moofSz = midBuf.readUInt32BE(0);
+    assert.equal(midBuf.slice(moofSz + 4, moofSz + 8).toString('latin1'), 'mdat');
+
+    const mp4Stream = jpStrm.body.streams.find((s) => s.url.includes('/jp-play?t='));
+    const playRes = await fetch(mp4Stream.url, { headers: { Range: 'bytes=500000-501023' } });
     assert.equal(playRes.status, 206, `expected 206 Range on /jp-play, got ${playRes.status}`);
     assert.match(playRes.headers.get('content-type') || '', /^video\/mp4/i);
     assert.match(playRes.headers.get('content-range') || '', /^bytes 500000-501023\/\d+/i);
@@ -100,7 +121,7 @@ async function main() {
     assert.ok(crTotal > 150000 && crTotal !== 46010, `unexpected ip-limit total size ${crTotal}`);
     const buf = Buffer.from(await playRes.arrayBuffer());
     assert.equal(buf.length, 1024);
-    console.log('[PASS] JustPorn E2E + 206 Range:', jp4kId, 'streams=', jpStrm.body.streams.length, 'top=', jpStrm.body.streams[0].name, 'cr=', playRes.headers.get('content-range'));
+    console.log('[PASS] JustPorn E2E + fMP4 HLS Seek + MP4 206:', jp4kId, 'streams=', jpStrm.body.streams.length, 'hlsSegs=', segUrls.length, 'midSegBytes=', midBuf.length);
     passed++;
 
     // 5. Token tampering rejected

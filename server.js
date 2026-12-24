@@ -4,6 +4,7 @@ const http = require('node:http');
 const { Readable } = require('node:stream');
 const ep = require('./eporner-source');
 const jp = require('./justporn-source');
+const mp4Hls = require('./mp4-hls');
 
 const PORT = Number(process.env.PORT || 7000);
 const VERSION = (() => { try { return require('./package.json').version || '2.1.0'; } catch { return '2.1.0'; } })();
@@ -242,6 +243,105 @@ async function handleEpPlay(req, res, urlObj) {
   }
 }
 
+const crypto = require('node:crypto');
+const _hlsSessions = new Map();
+
+function registerHlsSession(tok, data) {
+  const sid = crypto.createHash('sha1').update(tok).digest('base64url').slice(0, 14);
+  while (_hlsSessions.size > 120) _hlsSessions.delete(_hlsSessions.keys().next().value);
+  _hlsSessions.set(sid, { data, at: Date.now() });
+  return sid;
+}
+
+async function handleJpHls(req, res, urlObj, what, sidFromPath = '') {
+  DIAG.relay++;
+  const tok = urlObj.searchParams.get('t');
+  let data = tok ? jp.verifyJpToken(tok) : null;
+  if (!data && sidFromPath) {
+    const sess = _hlsSessions.get(sidFromPath);
+    if (sess) data = sess.data;
+  }
+  if (!data || !data.u) {
+    DIAG.relayFail++;
+    res.writeHead(tok ? 400 : 410, { 'content-type': 'text/plain', 'access-control-allow-origin': '*' });
+    return res.end(tok ? 'invalid token' : 'session expired');
+  }
+  const hdrs = {
+    'User-Agent': jp.UA,
+    Referer: data.r || `${jp.BASE_URL}/`,
+    ...(data.ck ? { Cookie: data.ck } : {}),
+  };
+  const cacheKey = `${data.vid || 'v'}:${data.q || 'q'}:${data.raw || data.u}`;
+  const loadParsed = async () => {
+    try {
+      return await mp4Hls.getParsedMp4(cacheKey, data.u, hdrs);
+    } catch (err) {
+      if (data.raw && data.raw !== data.u) {
+        const freshUrl = await jp.resolveStorageRedirect(data.raw, hdrs.Referer, data.ck || '', 4500);
+        if (freshUrl) return mp4Hls.getParsedMp4(cacheKey, freshUrl, hdrs);
+      }
+      throw err;
+    }
+  };
+  try {
+    const parsed = await loadParsed();
+    if (what === 'master') {
+      const origin = getPublicBaseUrl(req);
+      const sid = registerHlsSession(tok, data);
+      const body = mp4Hls.renderPlaylistM3u8(
+        parsed,
+        `${origin}/jp-hls/s/${sid}/seg_`,
+        `${origin}/jp-hls/s/${sid}/init.mp4`
+      );
+      res.writeHead(200, {
+        'content-type': 'application/vnd.apple.mpegurl; charset=utf-8',
+        'access-control-allow-origin': '*',
+        'cache-control': 'no-store',
+        'content-length': Buffer.byteLength(body),
+      });
+      return res.end(req.method === 'HEAD' ? undefined : body);
+    }
+    if (what === 'init') {
+      res.writeHead(200, {
+        'content-type': 'video/mp4',
+        'access-control-allow-origin': '*',
+        'cache-control': 'public, max-age=3600',
+        'content-length': parsed.initBuf.length,
+      });
+      return res.end(req.method === 'HEAD' ? undefined : parsed.initBuf);
+    }
+    const segM = /^seg_(\d+)$/.exec(what);
+    if (segM) {
+      const idx = Number(segM[1]);
+      if (idx < 0 || idx >= parsed.segments.length) {
+        res.writeHead(404, { 'content-type': 'text/plain', 'access-control-allow-origin': '*' });
+        return res.end('seg oob');
+      }
+      if (req.method === 'HEAD') {
+        res.writeHead(200, {
+          'content-type': 'video/iso.segment',
+          'access-control-allow-origin': '*',
+        });
+        return res.end();
+      }
+      const segBuf = await mp4Hls.buildSegmentM4s(parsed, idx, data.u, hdrs);
+      res.writeHead(200, {
+        'content-type': 'video/iso.segment',
+        'access-control-allow-origin': '*',
+        'cache-control': 'public, max-age=3600',
+        'content-length': segBuf.length,
+      });
+      return res.end(segBuf);
+    }
+    res.writeHead(404, { 'content-type': 'text/plain', 'access-control-allow-origin': '*' });
+    return res.end('bad hls path');
+  } catch (e) {
+    DIAG.relayFail++;
+    if (!res.headersSent) res.writeHead(502, { 'content-type': 'text/plain', 'access-control-allow-origin': '*' });
+    return res.end(e.message || 'jp hls err');
+  }
+}
+
 async function handleJpPlay(req, res, urlObj) {
   DIAG.relay++;
   const tok = urlObj.searchParams.get('t');
@@ -254,6 +354,7 @@ async function handleJpPlay(req, res, urlObj) {
   const hdrs = {
     'User-Agent': jp.UA,
     Referer: data.r || `${jp.BASE_URL}/`,
+    ...(data.ck ? { Cookie: data.ck } : {}),
   };
   try {
     return await pipeMediaResponse(req, res, data.u, { ...hdrs }, 'video/mp4');
@@ -328,6 +429,21 @@ async function handleHttpRequest(req, res) {
 
     if (rawPath === '/jp-play' || /^\/jp-play\/[^/]+\.mp4$/i.test(rawPath)) {
       return handleJpPlay(req, res, urlObj);
+    }
+
+    if (rawPath === '/jp-hls/master.m3u8') {
+      return handleJpHls(req, res, urlObj, 'master');
+    }
+    const jpSidM = /^\/jp-hls\/s\/([A-Za-z0-9_-]+)\/(init\.mp4|(seg_\d+)\.m4s)$/i.exec(rawPath);
+    if (jpSidM) {
+      return handleJpHls(req, res, urlObj, jpSidM[3] || 'init', jpSidM[1]);
+    }
+    if (rawPath === '/jp-hls/init.mp4') {
+      return handleJpHls(req, res, urlObj, 'init');
+    }
+    const jpSegM = /^\/jp-hls\/(seg_\d+)\.m4s$/i.exec(rawPath);
+    if (jpSegM) {
+      return handleJpHls(req, res, urlObj, jpSegM[1]);
     }
 
     const tmoParam = parseInt(urlObj.searchParams.get('tmo') || '0', 10);

@@ -567,25 +567,45 @@ async function getStreams(rawId, publicBaseUrl = '', timeoutMs = 10400) {
       if (!item.direct) continue;
       if (hasHi && item.q > 0 && item.q < 480) continue;
       const qLabel = item.q >= 240 ? String(item.q) : 'Auto';
-      const playUrl = base
-        ? `${base}/jp-play?t=${encodeURIComponent(signJpToken({ u: item.direct, raw: item.url, r: pageUrl, ck: cookies }))}`
-        : item.direct;
+      const tok = signJpToken({ u: item.direct, raw: item.url, r: pageUrl, ck: cookies, q: qLabel, vid });
+      const encTok = encodeURIComponent(tok);
       const qTag = item.q >= 2160 ? '4K UHD' : (item.text || `${qLabel}p`);
-      const title = `\u29c9 ${titleName}${yr}\n \u2318 JustPorn \u2317 MP4 \u2022 ${qTag}`;
-      streams.push({
-        name: `\u25a5 ${qLabel} \u25a5`,
-        title,
-        description: title,
-        url: playUrl,
-        _src: 'JustPorn',
-        _srv: 'MP4',
-        _q: item.q >= 240 ? String(item.q) : '',
-        behaviorHints: {
-          notWebReady: false,
-          isBingeable: false,
-          filename: `justporn-${vid}-${qLabel}p.mp4`,
-        },
-      });
+      if (base) {
+        const hlsUrl = `${base}/jp-hls/master.m3u8?t=${encTok}`;
+        const hlsTitle = `\u29c9 ${titleName}${yr}\n \u2318 JustPorn \u2317 HLS (Seekable) \u2022 ${qTag}`;
+        streams.push({
+          name: `\u25a5 ${qLabel} \u25a5`,
+          title: hlsTitle,
+          description: hlsTitle,
+          url: hlsUrl,
+          _src: 'JustPorn',
+          _srv: 'HLS',
+          _q: item.q >= 240 ? String(item.q) : '',
+          behaviorHints: {
+            notWebReady: true,
+            isBingeable: false,
+            filename: `justporn-${vid}-${qLabel}p.m3u8`,
+          },
+        });
+      }
+      if (!base || streams.length === 1) {
+        const playUrl = base ? `${base}/jp-play?t=${encTok}` : item.direct;
+        const title = `\u29c9 ${titleName}${yr}\n \u2318 JustPorn \u2317 MP4 \u2022 ${qTag}`;
+        streams.push({
+          name: `\u25a5 ${qLabel} \u25a5`,
+          title,
+          description: title,
+          url: playUrl,
+          _src: 'JustPorn',
+          _srv: 'MP4',
+          _q: item.q >= 240 ? String(item.q) : '',
+          behaviorHints: {
+            notWebReady: false,
+            isBingeable: false,
+            filename: `justporn-${vid}-${qLabel}p.mp4`,
+          },
+        });
+      }
     }
 
     if (streams.length) {
