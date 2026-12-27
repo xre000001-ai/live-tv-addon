@@ -34,6 +34,7 @@ async function main() {
     assert.deepEqual(man.body.catalogs.map((c) => c.id), ['eporner', 'justporn']);
     assert.ok(man.body.behaviorHints.adult === true);
     assert.ok(man.body.catalogs[0].extra[0].options.length >= 35);
+    assert.equal(man.body.catalogs[0].extra[0].options[0], 'Latest');
     assert.ok(man.body.catalogs[1].extra[0].options.length >= 35);
     console.log('[PASS] /manifest.json epCats=', man.body.catalogs[0].extra[0].options.length, 'jpCats=', man.body.catalogs[1].extra[0].options.length);
     passed++;

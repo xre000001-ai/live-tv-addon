@@ -19,8 +19,8 @@ const TOKEN_SECRET = crypto
   .digest();
 
 const SORT_CATEGORIES = [
-  { name: 'Top Weekly', kind: 'api', order: 'top-weekly', query: 'all' },
   { name: 'Latest', kind: 'api', order: 'latest', query: 'all' },
+  { name: 'Top Weekly', kind: 'api', order: 'top-weekly', query: 'all' },
   { name: 'Top Monthly', kind: 'api', order: 'top-monthly', query: 'all' },
   { name: 'Most Popular', kind: 'api', order: 'most-popular', query: 'all' },
   { name: 'Top Rated', kind: 'api', order: 'top-rated', query: 'all' },
